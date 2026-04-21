@@ -1,0 +1,208 @@
+newmtl Multiplier1Mtl
+Material Color
+Ka 0.00715504 0.018913 0.0315514
+Kd 0.00715504 0.018913 0.0315514
+Ks 0.000448943 0.0011867 0.0019797 
+
+d 1
+
+Ns 0
+
+newmtl Wings1Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.0627451 0.0627451 0.0627451 
+
+d 1
+
+Ns 0
+
+map_Ka Wings1_diff.png
+map_Kd Wings1_diff.png
+map_d Wings1_diff.png
+
+newmtl Top1Mtl
+Material Color
+Ka 0.409826 0 0.409826
+Kd 0.409826 0 0.409826
+Ks 0.162323 0 0.162323 
+
+d 0.501961
+
+Ns 0
+
+newmtl RightArm1Mtl
+Material Color
+Ka 0.982826 0.827726 0.271577
+Kd 0.982826 0.827726 0.271577
+Ks 0.389276 0.327844 0.107566 
+
+d 1
+
+Ns 0
+
+newmtl Base1Mtl
+Material Color
+Ka 0.103634 0.108711 0.14198
+Kd 0.103634 0.108711 0.14198
+Ks 0.00934739 0.00980532 0.0128061 
+
+d 1
+
+Ns 0
+
+newmtl Base2Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.0901961 0.0901961 0.0901961 
+
+d 0
+
+Ns 0
+
+newmtl Leftfloor1Mtl
+Material Color
+Ka 0.464741 0.21952 1
+Kd 0.464741 0.21952 1
+Ks 0.0291602 0.0137738 0.0627451 
+
+d 1
+
+Ns 0
+
+newmtl Torso1Mtl
+Material Color
+Ka 0.851252 0.827726 0.827726
+Kd 0.851252 0.827726 0.827726
+Ks 0.337162 0.327844 0.327844 
+
+d 1
+
+Ns 0
+
+newmtl Necklace1Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.0627451 0.0627451 0.0627451 
+
+d 1
+
+Ns 0
+
+map_Ka Necklace1_diff.png
+map_Kd Necklace1_diff.png
+map_d Necklace1_diff.png
+
+newmtl Torso2Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.396078 0.396078 0.396078 
+
+d 1
+
+Ns 0
+
+map_Ka Torso2_diff.png
+map_Kd Torso2_diff.png
+map_d Torso2_diff.png
+
+newmtl Head2Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.396078 0.396078 0.396078 
+
+d 1
+
+Ns 0
+
+map_Ka Head2_diff.png
+map_Kd Head2_diff.png
+map_d Head2_diff.png
+
+newmtl Cap1Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.0627451 0.0627451 0.0627451 
+
+d 1
+
+Ns 0
+
+map_Ka Cap1_diff.png
+map_Kd Cap1_diff.png
+map_d Cap1_diff.png
+
+newmtl Stand1Mtl
+Material Color
+Ka 0.000107187 0.535642 1
+Kd 0.000107187 0.535642 1
+Ks 6.72548e-06 0.0336089 0.0627451 
+
+d 1
+
+Ns 0
+
+newmtl Collect1Mtl
+Material Color
+Ka 0.0986892 1 0.113921
+Kd 0.0986892 1 0.113921
+Ks 0.00619226 0.0627451 0.00714798 
+
+d 1
+
+Ns 0
+
+newmtl Brainrotfloor1Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0234425 0.0231273 0.02408 
+
+d 1
+
+Ns 0
+
+newmtl Brainrotfloor2Mtl
+Material Color
+Ka 0 0 0
+Kd 0 0 0
+Ks 0 0 0 
+
+d 0.2
+
+Ns 0
+
+map_Ka Brainrotfloor2_diff.png
+map_Kd Brainrotfloor2_diff.png
+map_d Brainrotfloor2_diff.png
+
+newmtl Rightinnerfloor1Mtl
+Material Color
+Ka 0.618686 0.409826 1
+Kd 0.618686 0.409826 1
+Ks 0.0388195 0.0257146 0.0627451 
+
+d 1
+
+Ns 0
+
+newmtl Rightinnerfloor2Mtl
+Material Color
+Ka 0 0 0
+Kd 0 0 0
+Ks 0 0 0 
+
+d 0
+
+Ns 0
+
+map_Ka Brainrotfloor2_diff.png
+map_Kd Brainrotfloor2_diff.png
+map_d Brainrotfloor2_diff.png
+

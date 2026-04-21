@@ -1,0 +1,173 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: SHOP_HATS
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: SHOP_HATS
+  m_GUID: 04eec8695abd15749b1ea530abfc970d
+  m_SerializeEntries:
+  - m_GUID: 041aee70b0f39d24a9d5ab7e6b891c8d
+    m_Address: Assets/PREFABS/Shop/HATS/ObbyGame_Characters_hat_002.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 06969fd0d12b1a748952f59a89291473
+    m_Address: Assets/PREFABS/Shop/HATS/ObbyGame_Characters_hat_012.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0c04b88047314b94d826a7ce0d25ce76
+    m_Address: Assets/PREFABS/Shop/HATS/ObbyGame_Characters_hat_011.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 23dd492dd02863b4c8f9c14a9809d7a9
+    m_Address: Assets/PREFABS/Shop/HATS/ObbyGame_Characters_hat_045.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2769be6da97f13e43a56a42d63e477fc
+    m_Address: Assets/PREFABS/Shop/HATS/ObbyGame_Characters_hat_014.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 35c1de3ff9b1d494bb64b9ea139104cf
+    m_Address: Assets/PREFABS/Shop/HATS/ObbyGame_Characters_hat_017.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3615b9db584a5e340b75d69e3dc6cd5b
+    m_Address: Assets/PREFABS/Shop/HATS/ObbyGame_Characters_hat_025.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3d4adcaa8086d7241a8f7992f0b86f1e
+    m_Address: Assets/PREFABS/Shop/HATS/ObbyGame_Characters_hat_040.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 435f044eedd8a97409c2b56b28a2ad69
+    m_Address: Assets/PREFABS/Shop/HATS/ObbyGame_Characters_hat_001.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4745db272ab7bf34d98d224a94eda4c3
+    m_Address: Assets/PREFABS/Shop/HATS/ObbyGame_Characters_hat_009.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 49c2a970b7fa7394cb17003af2e4a714
+    m_Address: Assets/PREFABS/Shop/HATS/ObbyGame_Characters_hat_020.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4bafe75e97fc5274aa278b2d6d948145
+    m_Address: Assets/PREFABS/Shop/HATS/ObbyGame_Characters_hat_018.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4fc1d3d794479ab43acb8f5c742ccf14
+    m_Address: Assets/PREFABS/Shop/HATS/ObbyGame_Characters_hat_004.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5581115fbdcff7b46a4251a70f7fc50f
+    m_Address: Assets/PREFABS/Shop/HATS/ObbyGame_Characters_hat_036.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5774909891bc8a14ea984f918e400a92
+    m_Address: Assets/PREFABS/Shop/HATS/ObbyGame_Characters_hat_003.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 739c7260e938aeb4b83eb23db1144f8d
+    m_Address: Assets/PREFABS/Shop/HATS/ObbyGame_Characters_hat_046.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 73b8fcc05ddb8344c87d7dfc8e795485
+    m_Address: Assets/PREFABS/Shop/HATS/ObbyGame_Characters_hat_023.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7ff957f07e6092b4d9c2eaee815a7ef6
+    m_Address: Assets/PREFABS/Shop/HATS/ObbyGame_Characters_hat_008.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 82abd3e8f82a56740aec3be3cb92869f
+    m_Address: Assets/PREFABS/Shop/HATS/ObbyGame_Characters_hat_006.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 82fd8a62c0222124ea594eadc06fcd2b
+    m_Address: Assets/PREFABS/Shop/HATS/ObbyGame_Characters_hat_007.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 873bb719d464a764a99e007fb733fcf7
+    m_Address: Assets/PREFABS/Shop/HATS/ObbyGame_Characters_hat_016.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ac286fec0cb73c64990bdb8f02720c48
+    m_Address: Assets/PREFABS/Shop/HATS/ObbyGame_Characters_hat_021.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ada18632c0a43c248b4d22db2c5513a0
+    m_Address: Assets/PREFABS/Shop/HATS/ObbyGame_Characters_hat_042.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: afdb93470847fbb4e84c278eb93acc34
+    m_Address: Assets/PREFABS/Shop/HATS/ObbyGame_Characters_hat_005.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b4039718f3b7e3143b2b993c8fc81075
+    m_Address: Assets/PREFABS/Shop/HATS/ObbyGame_Characters_hat_047.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bf31113dfebc08041a38c33849122e99
+    m_Address: Assets/PREFABS/Shop/HATS/ObbyGame_Characters_hat_010.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c381d6f8e96f70f4eb075346e2706402
+    m_Address: Assets/PREFABS/Shop/HATS/ObbyGame_Characters_hat_024.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ece5f23cd732d3d4ab6373696fda55a3
+    m_Address: Assets/PREFABS/Shop/HATS/ObbyGame_Characters_hat_041.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f388baa0d3b40374790bbbdb5bd68629
+    m_Address: Assets/PREFABS/Shop/HATS/ObbyGame_Characters_hat_034.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f7acbc9a20ffc8e4ea9596d4978c9fa7
+    m_Address: Assets/PREFABS/Shop/HATS/ObbyGame_Characters_hat_027.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 1374650f54be8dc47ada689b641f26bc, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 55ee62ada36ac524a8f8069ebd5b10c6, type: 2}
+    - {fileID: 11400000, guid: a4582c13bc853fc4abd6ba80c30cd203, type: 2}

@@ -1,0 +1,188 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: SHOP_GLASSES
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: SHOP_GLASSES
+  m_GUID: ba78d142fdaf2894cb6b5de13604786f
+  m_SerializeEntries:
+  - m_GUID: 05583ae9f6a21b74cbe2c5926bdf83a6
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_041.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 06bef6ae90698ac4abe58c0f52ffcc8c
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_027.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 082d1afbd94d5e74da591c893142b6b4
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_035.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 087191c8aa9e63a47910bcd808252370
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_016.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0db793a5d0de51e4c81ecba7a69cd12b
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_004.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 111d332aab75fb340a36c9109f818cd6
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_002.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 168a50e524a010344abd55cc73fdd280
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_028.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 238f21558dfec254db76550ef6a48f10
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_010.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2ab885e6af105b44e8cb594c0869ff6f
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_018.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 30b5776fc554fcb439eaef9e86d4953c
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_014.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4381b62cf89f2024b9229c0451547ec9
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_030.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 58fc46eceb4ddd3488e21199b4766b16
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_012.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5aa83660a5d00194c9717418f1fb7ef7
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_006.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 605326695c0542d4da3b4f046b386bd6
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_031.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 606e4b3c398a08d47acf511c4abf04f8
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_015.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 616963123ee6f4e4885e42c53dfae2cb
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_005.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 667090ed7a552b142860ab187da6f193
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_003.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6bdfa0b85fa087041b21da8b37e2388a
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_011.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7a20db161c4c3214c8345792fb5e2d09
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_026.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7a253b668f62a3244ba6affc49e28242
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_025.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7eef0a9eb13a1464bac113ffe010e5cf
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_033.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7fa22bc377f32384592454fffa0a6799
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_023.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 835455ce0f9b6eb47bb4df5d861bebf6
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_032.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 85858af609456a34496f845b0a60dc1a
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_001.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 86c3783790192b04c8c76cfc7543d33d
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_034.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9cefd2c1c1016894183da4c25eaefa6b
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_009.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9e36203acaa9c1c4ab8cb63ea076ade2
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_036.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b3f0b2648e24ed544a5afcc454976143
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_000.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b4350b6ab6b82874b810ff7f1ac8f05b
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_013.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bb058b97a90a3b048bd98f2507f02608
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_029.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d6c88daf01219c341b1a77ecfd22d6f1
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_007.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ebd2203ba41e22042b713fb37c1a7f36
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_017.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fa5fb368b037d78448330efebcd92929
+    m_Address: Assets/PREFABS/Shop/GLASSES/ObbyGame_Characters_glasses_008.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 1374650f54be8dc47ada689b641f26bc, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 623a34a27e9561a46851c6472fb8cfbf, type: 2}
+    - {fileID: 11400000, guid: df4b845acb8f5cf428d53196d931e1ad, type: 2}

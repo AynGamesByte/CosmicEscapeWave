@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI_HAIR
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 4
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 256
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 1
+      enableTightPacking: 1
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 2800000, guid: 7cd162a00fd8de042a3f19e94ffb44bb, type: 3}
+    - {fileID: 2800000, guid: 2f50c8de4e592f24286af6a6c1822b20, type: 3}
+    - {fileID: 2800000, guid: b3ee24521c731464bab01731cbe2c9e3, type: 3}
+    - {fileID: 2800000, guid: ac731d8d08aad2a49b15779f51380160, type: 3}
+    - {fileID: 2800000, guid: 37613048da9f68847a348d8aeee5e8dd, type: 3}
+    - {fileID: 2800000, guid: 2d180a0488724064c97084bead46e7a9, type: 3}
+    - {fileID: 2800000, guid: 03d6d6694c1b0d840bbfccbeae4c85b5, type: 3}
+    - {fileID: 2800000, guid: bdf5ed9e379a4b349b3913728b3820d2, type: 3}
+    - {fileID: 21300000, guid: bdf5ed9e379a4b349b3913728b3820d2, type: 3}
+    - {fileID: 2800000, guid: 9e3e6d105dc8d5847b5b0915ba567107, type: 3}
+    - {fileID: 2800000, guid: cbf6e07270a330949a166ee1e1565a98, type: 3}
+    - {fileID: 2800000, guid: 54fc6c1a067b50344a558f0b5fbe7f1c, type: 3}
+    - {fileID: 2800000, guid: 22478a4ed3a920b418589e65d11eb58d, type: 3}
+    - {fileID: 2800000, guid: 0ecadc61832faac41832435b8562b61c, type: 3}
+    - {fileID: 2800000, guid: c8be4766b6e04ce45a98f242c463174a, type: 3}
+    - {fileID: 2800000, guid: 16c43e33b82db4d44ad1a3a8a746a266, type: 3}
+    - {fileID: 2800000, guid: 830cc3fef06e75b49826a7814c541d71, type: 3}
+    - {fileID: 2800000, guid: e71f7e749c0b62144ae94a91e41474d1, type: 3}
+    - {fileID: 2800000, guid: 87cfcde137580fc4892a6a2f13ca37ac, type: 3}
+    - {fileID: 2800000, guid: 599fbca5c128c794195bec11052e8436, type: 3}
+    - {fileID: 2800000, guid: fc1971b643f723c4c9e43416402b62a7, type: 3}
+    - {fileID: 2800000, guid: 14da4bcb7ea253c47b89408d32982916, type: 3}
+    - {fileID: 2800000, guid: e874b2cba3620764c87698e2e09d23dc, type: 3}
+    - {fileID: 2800000, guid: 2b4cc5637b58d17439c8cbdaf61288c7, type: 3}
+    - {fileID: 2800000, guid: b1a40b78ae6a33a49927c6da7f3e2c05, type: 3}
+    - {fileID: 2800000, guid: e1363e7f265ec7b478940ab5a3a02809, type: 3}
+    - {fileID: 2800000, guid: 8bb5ebfc793d6d54d8c8b21f9886d6ad, type: 3}
+    - {fileID: 2800000, guid: 90364ba167825d543a1f0d3d9dcaf4a5, type: 3}
+    - {fileID: 2800000, guid: 4517a9da62ca6e74085da8cb31372a12, type: 3}
+    - {fileID: 2800000, guid: 02672ac9b62fe6648b89ae633f67667d, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys: []
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites: []
+  m_PackedSpriteNamesToIndex: []
+  m_RenderDataMap: {}
+  m_Tag: UI_HAIR
+  m_IsVariant: 0

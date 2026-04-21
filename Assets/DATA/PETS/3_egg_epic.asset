@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fbb898e6a88340e4a86e7fef78a09057, type: 3}
+  m_Name: 3_egg_epic
+  m_EditorClassIdentifier: Assembly-CSharp::PetEggData
+  eggName: 
+  price: 75
+  pets:
+  - pet: {fileID: 11400000, guid: 6f08bfe8475b6874c9997b449a2aeb5e, type: 2}
+    chance: 48
+  - pet: {fileID: 11400000, guid: 5ee515f21093995499e239444797e4da, type: 2}
+    chance: 30
+  - pet: {fileID: 11400000, guid: 609fe21c3b2885047a1059182b9f9778, type: 2}
+    chance: 15
+  - pet: {fileID: 11400000, guid: 851eca5ddfbccc54dba135b2face1fdc, type: 2}
+    chance: 5
+  - pet: {fileID: 11400000, guid: af8e5eb07ca72c44998ddb75e813d06c, type: 2}
+    chance: 2

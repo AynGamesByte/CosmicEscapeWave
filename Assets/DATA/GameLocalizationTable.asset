@@ -1,0 +1,601 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4fb714b63522d7e458977fbe3ca72fc4, type: 3}
+  m_Name: GameLocalizationTable
+  m_EditorClassIdentifier: Assembly-CSharp::GameLocalizationTable
+  entries:
+  - key: action.interact
+    ru: "\u0412\u0437\u0430\u0438\u043C\u043E\u0434\u0435\u0439\u0441\u0442\u0432\u0438\u0435"
+    en: Interact
+  - key: action.place
+    ru: "\u041F\u043E\u0441\u0442\u0430\u0432\u0438\u0442\u044C"
+    en: Place
+  - key: action.replace
+    ru: "\u0417\u0430\u043C\u0435\u043D\u0438\u0442\u044C"
+    en: Replace
+  - key: action.sell
+    ru: "\u041F\u0440\u043E\u0434\u0430\u0442\u044C"
+    en: Sell
+  - key: action.take
+    ru: "\u0412\u0437\u044F\u0442\u044C"
+    en: Take
+  - key: brainrot.name.br_0
+    ru: "\u041D\u0443\u0431\u0438\u043D\u0438 \u041F\u0438\u0446\u0446\u0430\u043D\u0438\u043D\u0438"
+    en: Noobini Pizzanini
+  - key: brainrot.name.br_1
+    ru: "\u041F\u0438\u043F\u0438 \u041A\u043E\u0440\u043D\u0438"
+    en: Pipi Corni
+  - key: brainrot.name.br_10
+    ru: "\u0410\u0432\u043E\u043A\u0430\u0434\u0438\u043D\u0438 \u0410\u043D\u0442\u0438\u043B\u043E\u043F\u0438\u043D\u0438"
+    en: Avocadini Antilopini
+  - key: brainrot.name.br_11
+    ru: "\u0422\u0440\u0443\u043B\u0438\u043C\u0435\u0440\u043E \u0422\u0440\u0443\u043B\u0438\u0447\u0438\u043D\u0430"
+    en: Trulimero Trulicina
+  - key: brainrot.name.br_12
+    ru: "\u0411\u0430\u043C\u0431\u0438\u043D\u0438 \u041A\u0440\u043E\u0441\u0442\u0438\u043D\u0438"
+    en: Bambini Crostini
+  - key: brainrot.name.br_13
+    ru: "\u0411\u0430\u043D\u0430\u043D\u0438\u0442\u0430 \u0414\u0435\u043B\u044C\u0444\u0438\u043D\u0438\u0442\u0430"
+    en: Bananita Dolphinita
+  - key: brainrot.name.br_14
+    ru: "\u041F\u0435\u0440\u043E\u0447\u0435\u043B\u043B\u043E \u041B\u0435\u043C\u043E\u043D\u0447\u0435\u043B\u043B\u043E"
+    en: Perochello Lemonchello
+  - key: brainrot.name.br_15
+    ru: "\u0411\u0440\u0440\u0438 \u0411\u0440\u0440\u0438 \u0411\u0438\u043A\u0443\u0441
+      \u0414\u0438\u043A\u0443\u0441 \u0411\u043E\u043C\u0431\u0438\u043A\u0443\u0441"
+    en: Brri Brri Bicus Dicus Bombicus
+  - key: brainrot.name.br_16
+    ru: "\u0410\u0432\u043E\u043A\u0430\u0434\u0438\u043D\u0438 \u0413\u0443\u0444\u0444\u043E"
+    en: Avocadini Guffo
+  - key: brainrot.name.br_17
+    ru: "\u0421\u0430\u043B\u0430\u043C\u0438\u043D\u043E \u041F\u0438\u043D\u0433\u0432\u0438\u043D\u043E"
+    en: Salamino Penguino
+  - key: brainrot.name.br_18
+    ru: "\u041C\u0430\u043D\u0433\u043E\u043B\u0438\u043D\u0438 \u041F\u0430\u0440\u0440\u043E\u0447\u0438\u043D\u0438"
+    en: Mangolini Parrocini
+  - key: brainrot.name.br_19
+    ru: "\u041F\u0438\u043D\u0433\u0432\u0438\u043D\u043E \u041A\u043E\u043A\u043E\u0441\u0438\u043D\u043E"
+    en: Penguino Cocosino
+  - key: brainrot.name.br_2
+    ru: "\u041F\u0438\u043F\u0438 \u041A\u0438\u0432\u0438"
+    en: Pipi Kiwi
+  - key: brainrot.name.br_20
+    ru: "\u0411\u0430\u043D\u0434\u0438\u0442\u043E \u0411\u043E\u0431\u0440\u0438\u0442\u0442\u043E"
+    en: Bandito Bobritto
+  - key: brainrot.name.br_21
+    ru: "\u0411\u043E\u043D\u0435\u043A\u0430 \u0410\u043C\u0431\u0430\u043B\u0430\u0431\u0443"
+    en: Boneca Ambalabu
+  - key: brainrot.name.br_22
+    ru: "\u041A\u0430\u043A\u0442\u0443\u0441 \u0413\u0438\u043F\u043F\u043E\u0442\u0430\u043C\u043E"
+    en: Cacto Hipopotamo
+  - key: brainrot.name.br_23
+    ru: "\u0413\u0430\u043D\u0433\u0441\u0442\u0435\u0440 \u0424\u0443\u0442\u0435\u0440\u0430"
+    en: Gangster Footera
+  - key: brainrot.name.br_24
+    ru: "\u0422\u0430 \u0422\u0430 \u0422\u0430 \u0422\u0430 \u0421\u0430\u0445\u0443\u0440"
+    en: Ta Ta Ta Ta Sahur
+  - key: brainrot.name.br_25
+    ru: "\u0422\u0440\u0438\u043A-\u0422\u0440\u0430\u043A-\u0411\u0430\u0440\u0430\u0431\u0443\u043C"
+    en: Tric-Trac-Baraboom
+  - key: brainrot.name.br_26
+    ru: "\u0411\u043E\u043C\u0431\u0430\u0440\u0434\u0438\u0440\u043E \u041A\u0440\u043E\u043A\u043E\u0434\u0438\u043B\u043E"
+    en: Bombardiro Crocodilo
+  - key: brainrot.name.br_27
+    ru: "\u0411\u043E\u043C\u0431\u043E\u043C\u0431\u0438\u043D\u0438 \u0413\u0443\u0437\u0438\u043D\u0438"
+    en: Bombombini Gusini
+  - key: brainrot.name.br_28
+    ru: "\u041C\u043E\u0440\u043E\u043A\u0442\u0438\u043D\u0438 \u0411\u0440\u0435\u0439\u043D\u0438\u043D\u0438"
+    en: Carrotini Brainini
+  - key: brainrot.name.br_29
+    ru: "\u041A\u0430\u0432\u0430\u043B\u043B\u043E \u0412\u0438\u0440\u0442\u0443\u043E\u0437\u043E"
+    en: Cavallo Virtuoso
+  - key: brainrot.name.br_3
+    ru: "\u041B\u0438\u0440\u0438\u043B\u043B\u0438 \u041B\u0430\u0440\u0438\u043B\u043B\u0430"
+    en: Lirilli Larilla
+  - key: brainrot.name.br_30
+    ru: "\u0424\u0440\u0438\u0433\u043E \u041A\u0430\u043C\u0435\u043B\u043E"
+    en: Frigo Camelo
+  - key: brainrot.name.br_31
+    ru: "\u0413\u043E\u0440\u0438\u043B\u043B\u043E \u0410\u0440\u0431\u0443\u0437\u043D\u044B\u0439
+      \u0414\u0440\u0438\u043B\u044C\u043E"
+    en: Gorillo Watermelondrillo
+  - key: brainrot.name.br_32
+    ru: "\u041B\u0435\u0440\u0443\u043B\u0435\u0440\u0443\u043B\u0435\u0440\u0443\u043B\u0435"
+    en: Lerulerulerule
+  - key: brainrot.name.br_33
+    ru: "\u041E\u0440\u0430\u043D\u0433\u0443\u0442\u0438\u043D\u0438 \u0410\u043D\u0430\u043D\u0430\u0441\u0438\u043D\u0438"
+    en: Orangutini Ananasini
+  - key: brainrot.name.br_34
+    ru: "\u041D\u043E\u0441\u043E\u0440\u043E\u0433 \u0422\u043E\u0441\u0442\u0435\u0440\u0438\u043D\u043E"
+    en: Rhino Toasterino
+  - key: brainrot.name.br_35
+    ru: "\u0421\u043F\u0438\u043E\u043D\u0438\u0440\u043E \u0413\u043E\u043B\u0443\u0431\u0438\u0440\u043E"
+    en: Spioniro Golubiro
+  - key: brainrot.name.br_36
+    ru: "\u0422\u0435 \u0422\u0435 \u0422\u0435 \u0421\u0430\u0445\u0443\u0440"
+    en: Te Te Te Sahur
+  - key: brainrot.name.br_37
+    ru: "\u0422\u0438\u0433\u0440\u0438\u043B\u0438\u043D\u0438 \u0412\u0430\u0442\u0435\u0440\u043C\u0435\u043B\u0438\u043D\u0438"
+    en: Tigrilini Watermelini
+  - key: brainrot.name.br_38
+    ru: "\u0422\u0440\u0430\u043A\u043E\u0434\u0443\u043A\u043E\u0442\u0443\u043B\u0443
+      \u0414\u0435\u043B\u0435\u043F\u0430\u043B\u0430\u0434\u0443\u0441\u0442\u0443\u0437"
+    en: Tracoducotulu Delapeladustuz
+  - key: brainrot.name.br_39
+    ru: "\u0417\u0438\u0431\u0440\u0430 \u0417\u0443\u0431\u0440\u0430 \u0417\u0438\u0431\u0440\u0430\u043B\u0438\u043D\u0438"
+    en: Zibra Zubra Zibralini
+  - key: brainrot.name.br_4
+    ru: "\u0424\u043B\u0443\u0440\u0438\u0444\u043B\u0443\u0440\u0430"
+    en: Fluriflura
+  - key: brainrot.name.br_40
+    ru: "\u0411\u0430\u043B\u0435\u0440\u0438\u043D\u0430 \u041A\u0430\u043F\u0443\u0447\u0438\u043D\u0430"
+    en: Ballerina Cappuccina
+  - key: brainrot.name.br_41
+    ru: "\u0411\u043B\u0443\u0431\u0435\u0440\u0438\u043D\u0438 \u041E\u043A\u0442\u043E\u043F\u0443\u0441\u0438\u043D\u0438"
+    en: Blueberrinni Octopussini
+  - key: brainrot.name.br_42
+    ru: "\u0411\u0443\u0440\u0431\u0430\u043B\u043E\u043D\u0438 \u041B\u0443\u043B\u0438\u043B\u043E\u043B\u0438"
+    en: Burbaloni Luliloli
+  - key: brainrot.name.br_43
+    ru: "\u0428\u0435\u0444 \u041A\u0440\u0430\u0431\u0440\u0430\u043A\u0430\u0434\u0430\u0431\u0440\u0430"
+    en: Chef Crabracadabra
+  - key: brainrot.name.br_44
+    ru: "\u0428\u0438\u043C\u043F\u0430\u043D\u0437\u0438\u043D\u0438 \u0411\u0430\u043D\u0430\u043D\u0438\u043D\u0438"
+    en: Chimpanzini Bananini
+  - key: brainrot.name.br_45
+    ru: "\u0413\u043B\u043E\u0440\u0431\u043E \u0424\u0440\u0443\u0442\u0442\u043E\u0434\u0440\u0438\u043B\u044C\u043E"
+    en: Glorbo Fruttodrillo
+  - key: brainrot.name.br_46
+    ru: "\u041B\u0430\u0439\u043E\u043D\u0435\u043B \u041A\u0430\u043A\u0442\u0443\u0441\u0435\u043B\u0438"
+    en: Lionel Cactuseli
+  - key: brainrot.name.br_47
+    ru: "\u041F\u0430\u043D\u0434\u0430\u0447\u0447\u0438\u043D\u0438 \u0411\u0430\u043D\u0430\u043D\u0438\u043D\u0438"
+    en: Pandaccini Bananini
+  - key: brainrot.name.br_48
+    ru: "\u041A\u0430\u0440\u0442\u043E\u0444\u0435\u043B\u044C \u041F\u0438\u043F\u0438"
+    en: Pipi Potato
+  - key: brainrot.name.br_49
+    ru: "\u041A\u0432\u0438\u0432\u0438\u043E\u043B\u0438 \u0410\u043C\u0435\u043B\u0435\u043E\u043D\u043D\u0438"
+    en: Quivioli Ameleonni
+  - key: brainrot.name.br_5
+    ru: "\u0420\u0430\u043A\u0443\u043D\u0438 \u0414\u0436\u0430\u043D\u0434\u0435\u043B\u0438\u043D\u0438"
+    en: Raccooni Jandelini
+  - key: brainrot.name.br_50
+    ru: "\u0421\u0438\u0433\u043C\u0430 \u0411\u043E\u0439"
+    en: Sigma Boy
+  - key: brainrot.name.br_51
+    ru: "\u041A\u043B\u0443\u0431\u043D\u0438\u0447\u043A\u0430 \u0424\u043B\u0430\u043C\u0438\u043D\u0433\u0435\u043B\u043B\u0438"
+    en: Strawberrelli Flamingelli
+  - key: brainrot.name.br_52
+    ru: "\u0411\u0430\u043B\u043B\u0435\u0440\u0438\u043D\u043E \u041B\u043E\u043B\u043E\u043B\u043E"
+    en: Ballerino Lololo
+  - key: brainrot.name.br_53
+    ru: "\u0411\u0440\u0440 \u044D\u0441 \u0422\u0435\u0445 \u041F\u0430\u0442\u0438\u043F\u0443\u043C"
+    en: Brr es Teh Patipum
+  - key: brainrot.name.br_54
+    ru: "\u0411\u0443\u043B\u044C\u0431\u0438\u0442\u043E \u0411\u0430\u043D\u0434\u0438\u0442\u043E
+      \u0422\u0440\u0430\u043A\u0442\u043E\u0440\u0438\u0442\u043E"
+    en: Bulbito Bandito Traktorito
+  - key: brainrot.name.br_55
+    ru: "\u041A\u0430\u043A\u0430\u0441\u0438\u0442\u043E \u0421\u0430\u0442\u0430\u043B\u0438\u0442\u043E"
+    en: Cacasito Satalito
+  - key: brainrot.name.br_56
+    ru: "\u041A\u043E\u043A\u043E\u0444\u0430\u043D\u0442\u043E \u042D\u043B\u0435\u0444\u0430\u043D\u0442\u043E"
+    en: Cocofanto Elefanto
+  - key: brainrot.name.br_57
+    ru: "\u0416\u0438\u0440\u0430\u0444\u0430 \u0421\u0435\u043B\u0435\u0441\u0442\u0430"
+    en: Giraffa Celeste
+  - key: brainrot.name.br_58
+    ru: "\u041C\u0430\u0441\u0442\u043E\u0434\u043E\u043D\u0442\u0438\u043A\u043E
+      \u0422\u0435\u043B\u0435\u043F\u0438\u0434\u043E\u043D\u0435"
+    en: Mastodontico Telepiedone
+  - key: brainrot.name.br_59
+    ru: "\u041C\u0430\u0442\u0442\u0435\u043E"
+    en: Matteo
+  - key: brainrot.name.br_6
+    ru: "\u0421\u0432\u0438\u043D\u0438\u043D\u0430 \u0411\u043E\u043C\u0431\u0430\u0440\u0434\u0438\u043D\u043E"
+    en: Svinina Bombardino
+  - key: brainrot.name.br_60
+    ru: "\u041E\u0440\u043A\u0430\u043B\u0435\u0440\u043E \u041E\u0440\u043A\u0430\u043B\u0430"
+    en: Orcalero Orcala
+  - key: brainrot.name.br_61
+    ru: "\u041E\u0440\u043A\u0430\u043B\u0438\u0442\u0430 \u041E\u0440\u043A\u0430\u043B\u0430"
+    en: Orcalita Orcala
+  - key: brainrot.name.br_62
+    ru: "\u041F\u0430\u043A\u0440\u0430\u0445\u043C\u0430\u0442\u043C\u0430\u043C\u0430\u0442"
+    en: Pakrahmatmamat
+  - key: brainrot.name.br_63
+    ru: "\u041F\u0438\u043A\u043A\u043E\u043D\u0438 \u041C\u0430\u0448\u0438\u043D\u0430"
+    en: Piccione Macchina
+  - key: brainrot.name.br_64
+    ru: "\u0426\u0438\u0441\u0442\u0435\u0440\u043D\u0430 \u0422\u0430\u0440\u0442\u0430\u0440\u0443\u0433\u0430"
+    en: Tartaruga Cisterna
+  - key: brainrot.name.br_65
+    ru: "\u0422\u0438\u0433\u0440\u043E\u043B\u0438\u0433\u0440\u0435 \u0424\u0440\u0443\u0442\u043E\u043D\u043D\u0438"
+    en: Tigroligre Frutonni
+  - key: brainrot.name.br_66
+    ru: "\u0422\u0440\u0430\u043B\u0430\u043B\u0435\u0440\u043E \u0422\u0440\u0430\u043B\u0430\u043B\u0430"
+    en: Tralalero Tralala
+  - key: brainrot.name.br_67
+    ru: "\u0422\u0440\u0435\u043D\u043E\u0441\u0442\u0440\u0443\u0437\u0437\u043E
+      \u0422\u0443\u0440\u0431\u043E 3000"
+    en: Trenostruzzo Turbo 3000
+  - key: brainrot.name.br_68
+    ru: "\u0422\u0440\u0438\u043F\u043F\u0438 \u0422\u0440\u043E\u043F\u043F\u0438
+      \u0422\u0440\u043E\u043F\u043F\u0430 \u0422\u0440\u0438\u043F\u043F\u0430"
+    en: Trippi Troppi Troppa Trippa
+  - key: brainrot.name.br_69
+    ru: "\u0423\u0434\u0438\u043D \u0414\u0438\u043D \u0414\u0438\u043D \u0414\u0443\u043D"
+    en: Udin Din Din Dun
+  - key: brainrot.name.br_7
+    ru: "\u0422\u0430\u043B\u044C\u043F\u0430 \u0414\u0438 \u0424\u0435\u0440\u043E"
+    en: Talpa Di Fero
+  - key: brainrot.name.br_70
+    ru: "\u0411\u0438\u0437\u043E\u043D\u0442\u0435 \u0414\u0436\u0443\u043F\u043F\u0438\u0442\u0435\u0440\u0435"
+    en: Bisonte Giuppitere
+  - key: brainrot.name.br_71
+    ru: "\u0427\u0438\u043A\u043B\u0435\u0442\u0435\u0439\u0440\u0430 \u0411\u0438\u043A\u0438\u043A\u043B\u0435\u0442\u0435\u0439\u0440\u0430"
+    en: Chicleteira Bicicleteira
+  - key: brainrot.name.br_72
+    ru: "\u0414\u0440\u0430\u043A\u043E\u043D \u041A\u0430\u043D\u043D\u0435\u043B\u043B\u043E\u043D\u0438"
+    en: Dragon Cannelloni
+  - key: brainrot.name.br_73
+    ru: "\u042D\u0441\u043E\u043A \u0421\u0435\u043A\u043E\u043B\u0430\u0445"
+    en: Esok Sekolah
+  - key: brainrot.name.br_74
+    ru: "\u0413\u0430\u0440\u0430\u043C\u0430 \u0438 \u041C\u0430\u0434\u0443\u043D\u0434\u0443\u043D\u0433"
+    en: Garama and Madundung
+  - key: brainrot.name.br_75
+    ru: "\u0413\u0440\u0435\u0439\u043F\u0443\u0441\u0441 \u041C\u0435\u0434\u0443\u0441\u0441\u0438"
+    en: Graipuss Medussi
+  - key: brainrot.name.br_76
+    ru: "\u0440\u0430\u0431\u043E\u0442\u0430 \u0440\u0430\u0431\u043E\u0442\u0430
+      \u0440\u0430\u0431\u043E\u0442\u0430 \u0441\u0430\u0445\u0443\u0440"
+    en: job job job sahur
+  - key: brainrot.name.br_77
+    ru: "\u041A\u0435\u0442\u0447\u0443\u0440\u0443 \u0438 \u041C\u0443\u0441\u0442\u0443\u0440\u0443"
+    en: Ketchuru and Musturu
+  - key: brainrot.name.br_78
+    ru: "\u041B\u0430 \u0413\u0440\u0430\u043D\u0434\u0435 \u041A\u043E\u043C\u0431\u0438\u043D\u0430\u0441\u044C\u043E\u043D"
+    en: La Grande Combinasion
+  - key: brainrot.name.br_79
+    ru: "\u041B\u0430 \u0412\u0430\u043A\u0430 \u0421\u0430\u0442\u0443\u0440\u043D\u043E"
+    en: La Vacca Saturno
+  - key: brainrot.name.br_8
+    ru: "\u041A\u0430\u043F\u0443\u0447\u0438\u043D\u043E\u0410\u0441\u0441\u0430\u0441\u0438\u043D\u043E"
+    en: CappuccinoAssassino
+  - key: brainrot.name.br_80
+    ru: "\u041B\u0430\u0441 \u0422\u0440\u0430\u043B\u0430\u043B\u0435\u0440\u0438\u0442\u0430\u0441"
+    en: Las Tralaleritas
+  - key: brainrot.name.br_81
+    ru: "\u041B\u043E\u0441 \u0422\u0440\u0430\u043B\u0430\u043B\u0435\u0440\u0438\u0442\u043E\u0441"
+    en: Los Tralaleritos
+  - key: brainrot.name.br_82
+    ru: "\u042F\u0434\u0435\u0440\u043D\u044B\u0439 \u0414\u0438\u043D\u043E\u0437\u0430\u0432\u0440"
+    en: Nuclearo Dinossauro
+  - key: brainrot.name.br_83
+    ru: "\u0413\u043E\u0440\u044F\u0447\u0430\u044F \u0442\u043E\u0447\u043A\u0430
+      \u043F\u043E\u0435\u0434\u0430\u043D\u0438\u044F \u043C\u0430\u0440\u0438\u0445\u0443\u0430\u043D\u044B"
+    en: Pot Hotspot
+  - key: brainrot.name.br_84
+    ru: "\u0421\u043F\u0430\u0433\u0435\u0442\u0442\u0438 \u0422\u0443\u0430\u043B\u0435\u0442\u0442\u0438"
+    en: Spaghetti Tualetti
+  - key: brainrot.name.br_85
+    ru: "\u041A\u043B\u0443\u0431\u043D\u0438\u0447\u043D\u044B\u0439 \u0441\u043B\u043E\u043D"
+    en: Strawberry Elephant
+  - key: brainrot.name.br_86
+    ru: "\u0422\u043E\u0440\u0440\u0442\u0443\u0433\u0438\u043D\u043D\u0438 \u0414\u0440\u0430\u0433\u043E\u043D\u0444\u0440\u0443\u043A\u0442\u0438\u043D\u0438"
+    en: Torrtuginni Dragonfrutini
+  - key: brainrot.name.br_9
+    ru: "\u0411\u0440\u0440 \u0411\u0440\u0440 \u041F\u0430\u0442\u0430\u043F\u0438\u043C"
+    en: Brr Brr Patapim
+  - key: label.level_short_format
+    ru: "\u0423\u0440\u0432. {0}"
+    en: LvL {0}
+  - key: brainrot.zone.common
+    ru: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0437\u043E\u043D\u0430"
+    en: Common Zone
+  - key: brainrot.zone.uncommon
+    ru: "\u041D\u0435\u043E\u0431\u044B\u0447\u043D\u0430\u044F \u0437\u043E\u043D\u0430"
+    en: Uncommon Zone
+  - key: brainrot.zone.rare
+    ru: "\u0420\u0435\u0434\u043A\u0430\u044F \u0437\u043E\u043D\u0430"
+    en: Rare Zone
+  - key: brainrot.zone.epic
+    ru: "\u042D\u043F\u0438\u0447\u0435\u0441\u043A\u0430\u044F \u0437\u043E\u043D\u0430"
+    en: Epic Zone
+  - key: brainrot.zone.legendary
+    ru: "\u041B\u0435\u0433\u0435\u043D\u0434\u0430\u0440\u043D\u0430\u044F \u0437\u043E\u043D\u0430"
+    en: Legendary Zone
+  - key: brainrot.zone.mythical
+    ru: "\u041C\u0438\u0444\u0438\u0447\u0435\u0441\u043A\u0430\u044F \u0437\u043E\u043D\u0430"
+    en: Mythical Zone
+  - key: brainrot.zone.cosmic
+    ru: "\u041A\u043E\u0441\u043C\u0438\u0447\u0435\u0441\u043A\u0430\u044F \u0437\u043E\u043D\u0430"
+    en: Cosmic Zone
+  - key: rarity.common
+    ru: "\u041E\u0431\u044B\u0447\u043D\u044B\u0439"
+    en: Common
+  - key: rarity.cosmic
+    ru: "\u041A\u043E\u0441\u043C\u0438\u0447\u0435\u0441\u043A\u0438\u0439"
+    en: Cosmic
+  - key: rarity.epic
+    ru: "\u042D\u043F\u0438\u0447\u0435\u0441\u043A\u0438\u0439"
+    en: Epic
+  - key: rarity.legendary
+    ru: "\u041B\u0435\u0433\u0435\u043D\u0434\u0430\u0440\u043D\u044B\u0439"
+    en: Legendary
+  - key: rarity.mythical
+    ru: "\u041C\u0438\u0444\u0438\u0447\u0435\u0441\u043A\u0438\u0439"
+    en: Mythical
+  - key: rarity.rare
+    ru: "\u0420\u0435\u0434\u043A\u0438\u0439"
+    en: Rare
+  - key: rarity.uncommon
+    ru: "\u041D\u0435\u043E\u0431\u044B\u0447\u043D\u044B\u0439"
+    en: Uncommon
+  - key: ui.prefab_timer_before_ads_timer_before_ads_canvas_background_2
+    ru: "\u0420\u0435\u043A\u043B\u0430\u043C\u0430 \u0447\u0435\u0440\u0435\u0437"
+    en: Advertisement in
+  - key: ui.scene_samplescene_canvas_brainrotmarket_downpanel_button_text_tmp
+    ru: "\u041F\u0440\u043E\u0434\u0430\u0442\u044C"
+    en: Sell
+  - key: ui.scene_samplescene_canvas_brainrotmarket_downpanel_imageincomepersec_bg_image_text_tmp
+    ru: "\u0414\u043E\u0445\u043E\u0434 \u0432 \u0441\u0435\u043A"
+    en: IncomePerSec
+  - key: ui.scene_samplescene_canvas_brainrotmarket_downpanel_imagesellprice_bg_image_text_tmp
+    ru: "\u0426\u0435\u043D\u0430"
+    en: SellPrice
+  - key: ui.scene_samplescene_canvas_brainrotmarket_upperbg_text_tmp
+    ru: "\u041C\u0430\u0433\u0430\u0437\u0438\u043D"
+    en: Store
+  - key: ui.scene_samplescene_canvas_index_db_leftpanel_common_text_tmp
+    ru: "\u041E\u0431\u044B\u0447\u043D\u044B\u0439"
+    en: Common
+  - key: ui.scene_samplescene_canvas_index_db_leftpanel_cosmic_text_tmp
+    ru: "\u041A\u043E\u0441\u043C\u0438\u0447\u0435\u0441\u043A\u0438\u0439"
+    en: Cosmic
+  - key: ui.scene_samplescene_canvas_index_db_leftpanel_epic_text_tmp
+    ru: "\u042D\u043F\u0438\u0447\u0435\u0441\u043A\u0438\u0439"
+    en: Epic
+  - key: ui.scene_samplescene_canvas_index_db_leftpanel_legendary_text_tmp
+    ru: "\u041B\u0435\u0433\u0435\u043D\u0434\u0430\u0440\u043D\u044B\u0439"
+    en: Legendary
+  - key: ui.scene_samplescene_canvas_index_db_leftpanel_mythical_text_tmp
+    ru: "\u041C\u0438\u0444\u0438\u0447\u0435\u0441\u043A\u0438\u0439"
+    en: Mythical
+  - key: ui.scene_samplescene_canvas_index_db_leftpanel_rare_text_tmp
+    ru: "\u0420\u0435\u0434\u043A\u0438\u0439"
+    en: Rare
+  - key: ui.scene_samplescene_canvas_index_db_leftpanel_uncommon_text_tmp
+    ru: "\u041D\u0435\u043E\u0431\u044B\u0447\u043D\u044B\u0439"
+    en: Uncommon
+  - key: ui.scene_samplescene_canvas_index_db_upperbg_text_tmp
+    ru: "\u041C\u0430\u0433\u0430\u0437\u0438\u043D"
+    en: Store
+  - key: ui.scene_samplescene_canvas_leftpanel_br_database_text_tmp
+    ru: "\u0418\u043D\u0434\u0435\u043A\u0441"
+    en: Index
+  - key: ui.scene_samplescene_canvas_leftpanel_pets_text_tmp
+    ru: "\u041F\u0438\u0442\u043E\u043C\u0446\u044B"
+    en: Pets
+  - key: ui.scene_samplescene_canvas_leftpanel_rebirth_text_tmp
+    ru: "\u041F\u0435\u0440\u0435\u0440\u043E\u0436\u0434\u0435\u043D\u0438\u0435"
+    en: Rebirth
+  - key: ui.scene_samplescene_canvas_leftpanel_store_text_tmp
+    ru: "\u041C\u0430\u0433\u0430\u0437\u0438\u043D"
+    en: Store
+  - key: ui.scene_samplescene_canvas_leftpanel_trails_text_tmp
+    ru: "\u0421\u043B\u0435\u0434"
+    en: Trails
+  - key: ui.scene_samplescene_canvas_leftpanel_vip_text_tmp
+    ru: "\u0412.\u0418.\u041F"
+    en: V.I.P
+  - key: ui.scene_samplescene_canvas_lng_buttons_button_1_text_tmp
+    ru: 'RU
+
+'
+    en: 'RU
+
+'
+  - key: ui.scene_samplescene_canvas_lng_buttons_button_text_tmp
+    ru: 'EN
+
+'
+    en: 'EN
+
+'
+  - key: ui.scene_samplescene_canvas_newstorewindow_rightpanel_actionbutton_text_tmp
+    ru: Button
+    en: Button
+  - key: ui.scene_samplescene_canvas_newstorewindow_upperbg_text_tmp
+    ru: "\u041C\u0430\u0433\u0430\u0437\u0438\u043D"
+    en: Store
+  - key: ui.scene_samplescene_canvas_rebirth_image_currentmoneymultiplyer_currenttxt
+    ru: "\u0422\u0435\u043A\u0443\u0449\u0438\u0439"
+    en: Current
+  - key: ui.scene_samplescene_canvas_rebirth_image_currentmoneymultiplyer_text_tmp
+    ru: Button
+    en: Button
+  - key: ui.scene_samplescene_canvas_rebirth_image_info
+    ru: "\u041F\u0435\u0440\u0435\u0440\u043E\u0436\u0434\u0435\u043D\u0438\u0435
+      \u043E\u0431\u043D\u0443\u043B\u044F\u0435\u0442 \u0432\u0430\u0448 \u0443\u0440\u043E\u0432\u0435\u043D\u044C
+      \u0441\u043A\u043E\u0440\u043E\u0441\u0442\u0438 \u0438 \u043F\u0440\u044B\u0436\u043A\u0430!"
+    en: Rebirth resets your speed and jump levels!
+  - key: ui.scene_samplescene_canvas_rebirth_image_nextmoneymultiplyer_nexttxt
+    ru: "\u0421\u043B\u0435\u0434\u0443\u044E\u0449\u0438\u0439"
+    en: Next
+  - key: ui.scene_samplescene_canvas_rebirth_image_nextmoneymultiplyer_text_tmp
+    ru: Button
+    en: Button
+  - key: ui.scene_samplescene_canvas_rebirth_image_rebirth
+    ru: "\u041F\u0415\u0420\u0415\u0420\u041E\u0416\u0414\u0415\u041D\u0418\u0415"
+    en: REBIRTH
+  - key: ui.scene_samplescene_canvas_rebirth_image_rebirth_text_tmp
+    ru: "\u041F\u0435\u0440\u0435\u0440\u043E\u0436\u0434\u0435\u043D\u0438\u0435"
+    en: Rebirth
+  - key: ui.scene_samplescene_canvas_rebirth_image_skiprebirth_text_tmp
+    ru: "\u041F\u0440\u043E\u043F\u0443\u0441\u0442\u0438\u0442\u044C \u043F\u0435\u0440\u0435\u0440\u043E\u0436\u0434\u0435\u043D\u0438\u0435"
+    en: Skip Rebirth
+  - key: ui.scene_samplescene_canvas_rebirth_image_skiprebirth_text_tmp_1
+    ru: "\u0421\u043E\u0445\u0440\u0430\u043D\u0438\u0442\u044C \u0441\u043A\u043E\u0440\u043E\u0441\u0442\u044C \u0438 \u043F\u0440\u044B\u0436\u043E\u043A!"
+    en: Keep Speed + Jump!
+  - key: ui.scene_samplescene_canvas_rightpanel_luckyspin_text_tmp
+    ru: "\u0421\u043F\u0438\u043D"
+    en: Spin
+  - key: ui.scene_samplescene_canvas_rightpanel_prisedaily_text_tmp
+    ru: "\u0415\u0436\u0435\u0434\u043D\u0435\u0432\u043D\u044B\u0435"
+    en: Daily
+  - key: ui.scene_samplescene_canvas_rightpanel_priseminute_text_tmp
+    ru: "\u041C\u0438\u043D\u0443\u0442\u043D\u044B\u0435"
+    en: Min
+  - key: ui.scene_samplescene_canvas_speedupgradeui_row2_currentlevel_image_name
+    ru: "\u0421\u043A\u043E\u0440\u043E\u0441\u0442\u044C"
+    en: Speed
+  - key: ui.scene_samplescene_canvas_speedupgradeui_row2_nextlevel_image_name
+    ru: "\u0421\u043A\u043E\u0440\u043E\u0441\u0442\u044C"
+    en: Speed
+  - key: ui.scene_samplescene_canvas_speedupgradeui_row2_text_tmp
+    ru: "+5 \u0441\u043A\u043E\u0440\u043E\u0441\u0442\u044C"
+    en: +5 speed
+  - key: ui.scene_samplescene_canvas_speedupgradeui_row3_currentlevel_image_name
+    ru: "\u041F\u0440\u044B\u0436\u043E\u043A"
+    en: Jump
+  - key: ui.scene_samplescene_canvas_speedupgradeui_row3_nextlevel_image_name
+    ru: "\u041F\u0440\u044B\u0436\u043E\u043A"
+    en: Jump
+  - key: ui.scene_samplescene_canvas_speedupgradeui_row3_text_tmp
+    ru: "+1 \u043F\u0440\u044B\u0436\u043E\u043A"
+    en: +1 jump
+  - key: ui.scene_samplescene_canvas_speedupgradeui_row4_currentlevel_image_name
+    ru: "\u041F\u0435\u0440\u0435\u043D\u043E\u0441"
+    en: Carry
+  - key: ui.scene_samplescene_canvas_speedupgradeui_row4_nextlevel_image_name
+    ru: "\u041F\u0435\u0440\u0435\u043D\u043E\u0441"
+    en: Carry
+  - key: ui.scene_samplescene_canvas_speedupgradeui_row4_text_tmp
+    ru: "+1 \u043F\u0435\u0440\u0435\u043D\u043E\u0441"
+    en: +1 carry
+  - key: ui.scene_samplescene_canvas_speedupgradeui_row_currentlevel_image_name
+    ru: "\u0421\u043A\u043E\u0440\u043E\u0441\u0442\u044C"
+    en: Speed
+  - key: ui.scene_samplescene_canvas_speedupgradeui_row_nextlevel_image_name
+    ru: "\u0421\u043A\u043E\u0440\u043E\u0441\u0442\u044C"
+    en: Speed
+  - key: ui.scene_samplescene_canvas_speedupgradeui_row_text_tmp
+    ru: "+1 \u0441\u043A\u043E\u0440\u043E\u0441\u0442\u044C"
+    en: +1 speed
+  - key: ui.scene_samplescene_canvas_speedupgradeui_upperbg_text_tmp
+    ru: "\u041F\u0440\u043E\u043A\u0430\u0447\u043A\u0430"
+    en: Upgrades
+  - key: ui.scene_samplescene_canvas_vip_image_crowntext
+    ru: "\u041A\u043E\u0440\u043E\u043D\u0430"
+    en: Crown
+  - key: ui.scene_samplescene_canvas_vip_image_incomex2text
+    ru: "\u0414\u043E\u0445\u043E\u0434 \u04252"
+    en: Income X2
+  - key: ui.scene_samplescene_canvas_vip_image_newsafezonestext
+    ru: "\u041D\u043E\u0432\u044B\u0435 \u0443\u043A\u0440\u044B\u0442\u0438\u044F"
+    en: New safe zones
+  - key: ui.scene_samplescene_canvas_vip_image_noadstext
+    ru: "\u041D\u0438\u043A\u0430\u043A\u043E\u0439 \u0440\u0435\u043A\u043B\u0430\u043C\u044B"
+    en: No Ads
+  - key: ui.scene_samplescene_canvas_vip_image_vip
+    ru: "\u0412\u0418\u041F"
+    en: VIP
+  - key: ui.scene_samplescene_canvas_vip_image_vip2min_text_tmp
+    ru: "\u0412\u0418\u041F \u043D\u0430 2 \u043C\u0438\u043D."
+    en: Vip2Min
+  - key: ui.scene_samplescene_canvas_vip_image_vipalways_text_tmp
+    ru: "\u0412\u0418\u041F \u041D\u0430\u0432\u0441\u0435\u0433\u0434\u0430"
+    en: VipAlways
+  - key: ui.scene_samplescene_canvas_vip_image_vipstatustext
+    ru: "\u0412\u0418\u041F \u0421\u0442\u0430\u0442\u0443\u0441"
+    en: VipStatus
+  - key: ui.scene_samplescene_map_brainrotmarket_text_tmp
+    ru: "\u041F\u0440\u043E\u0434\u0430\u0442\u044C"
+    en: Sell
+  - key: ui.scene_samplescene_map_outfitstore_text_tmp
+    ru: "\u041C\u0430\u0433\u0430\u0437\u0438\u043D"
+    en: Shop
+  - key: ui.scene_samplescene_map_upgradeshop_store_text_tmp
+    ru: "\u041F\u0440\u043E\u043A\u0430\u0447\u043A\u0430"
+    en: Upgrades
+  - key: ui.scene_samplescene_map_vipcolliders_cube_10_vip_text
+    ru: "\u0412\u0418\u041F"
+    en: VIP
+  - key: ui.scene_samplescene_map_vipcolliders_cube_11_vip_text
+    ru: "\u0412\u0418\u041F"
+    en: VIP
+  - key: ui.scene_samplescene_map_vipcolliders_cube_1_vip_text
+    ru: "\u0412\u0418\u041F"
+    en: VIP
+  - key: ui.scene_samplescene_map_vipcolliders_cube_2_vip_text
+    ru: "\u0412\u0418\u041F"
+    en: VIP
+  - key: ui.scene_samplescene_map_vipcolliders_cube_3_vip_text
+    ru: "\u0412\u0418\u041F"
+    en: VIP
+  - key: ui.scene_samplescene_map_vipcolliders_cube_4_vip_text
+    ru: "\u0412\u0418\u041F"
+    en: VIP
+  - key: ui.scene_samplescene_map_vipcolliders_cube_5_vip_text
+    ru: "\u0412\u0418\u041F"
+    en: VIP
+  - key: ui.scene_samplescene_map_vipcolliders_cube_6_vip_text
+    ru: "\u0412\u0418\u041F"
+    en: VIP
+  - key: ui.scene_samplescene_map_vipcolliders_cube_7_vip_text
+    ru: "\u0412\u0418\u041F"
+    en: VIP
+  - key: ui.scene_samplescene_map_vipcolliders_cube_8_vip_text
+    ru: "\u0412\u0418\u041F"
+    en: VIP
+  - key: ui.scene_samplescene_map_vipcolliders_cube_9_vip_text
+    ru: "\u0412\u0418\u041F"
+    en: VIP
+  - key: ui.scene_samplescene_map_vipcolliders_cube_vip_text
+    ru: "\u0412\u0418\u041F"
+    en: VIP
+  - key: ui.slow_mode_off
+    ru: "[T] \u041C\u0435\u0434\u043B: \u0412\u042B\u041A\u041B"
+    en: '[T] Slow: OFF'
+  - key: ui.slow_mode_on
+    ru: "[T] \u041C\u0435\u0434\u043B: \u0412\u041A\u041B"
+    en: '[T] Slow: ON'
+  - key: unit.per_second_short
+    ru: "/\u0441"
+    en: /s
+  - key: unit.second_short
+    ru: "\u0441"
+    en: s
+  - key: vip.status.active
+    ru: "\u0412\u0418\u041F \u0441\u0442\u0430\u0442\u0443\u0441 \u043E\u0444\u043E\u0440\u043C\u043B\u0435\u043D!"
+    en: VIP status is active!
+  - key: vip.status.inactive
+    ru: "\u0412\u0418\u041F \u043D\u0435 \u0430\u043A\u0442\u0438\u0432\u0435\u043D"
+    en: VIP status is not active
+  - key: vip.status.time_left
+    ru: "\u0412\u0418\u041F \u043E\u0441\u0442\u0430\u043B\u043E\u0441\u044C:"
+    en: 'VIP time left:'
+  - key: needAutorization
+    ru: "\u0442\u0440\u0435\u0431\u0443\u0435\u0442\u0441\u044F \u0430\u0432\u0442\u043E\u0440\u0438\u0437\u0430\u0446\u0438\u044F"
+    en: authorization required
+  - key: wave.label.stretch
+    ru: "\u0421\u0443\u043C\u0430\u0441\u0448\u0435\u0434\u0448\u0430\u044F \u0432\u043E\u043B\u043D\u0430"
+    en: Wacky Wave
+  - key: wave.label.snake
+    ru: "\u0417\u043C\u0435\u0438\u043D\u0430\u044F \u0432\u043E\u043B\u043D\u0430"
+    en: Snakey Wave
+  - key: wave.label.missing
+    ru: "\u041D\u0435\u0440\u043E\u0432\u043D\u0430\u044F \u0432\u043E\u043B\u043D\u0430"
+    en: Wonky Wave

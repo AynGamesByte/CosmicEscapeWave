@@ -1,0 +1,168 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: SHOP_HAIRS
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: SHOP_HAIRS
+  m_GUID: 801a6504b291c794eab7eb29bca5bc64
+  m_SerializeEntries:
+  - m_GUID: 028fe452f000be6428ec7a755f6c6be6
+    m_Address: Assets/PREFABS/Shop/HAIRS/ObbyGame_Characters_hair_048.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 08888b8131e0918408c64ebd39427d87
+    m_Address: Assets/PREFABS/Shop/HAIRS/ObbyGame_Characters_hair_061.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0a7775cc8708197429cc590fbe7eae23
+    m_Address: Assets/PREFABS/Shop/HAIRS/ObbyGame_Characters_hair_042.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0f265620e6500574cbb00b2ee63b277e
+    m_Address: Assets/PREFABS/Shop/HAIRS/ObbyGame_Characters_hair_031.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 27a746a726e34c24e8cd5a4973949be8
+    m_Address: Assets/PREFABS/Shop/HAIRS/ObbyGame_Characters_hair_055.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 27f5e36bacf84454ab4917b4d59e9e21
+    m_Address: Assets/PREFABS/Shop/HAIRS/ObbyGame_Characters_hair_046.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2a39ec9c94819e24e9bb7abbfd58ad5b
+    m_Address: Assets/PREFABS/Shop/HAIRS/ObbyGame_Characters_hair_034.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3bdc86fe38af01a4195c91e262ee326a
+    m_Address: Assets/PREFABS/Shop/HAIRS/ObbyGame_Characters_hair_030.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3e40c33b51b41544e8a955e5239d0562
+    m_Address: Assets/PREFABS/Shop/HAIRS/ObbyGame_Characters_hair_036.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4157826dfc44b0e4a84945e519f92b3c
+    m_Address: Assets/PREFABS/Shop/HAIRS/ObbyGame_Characters_hair_059.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4c306b561aad67a4ea98da877a4b8c2d
+    m_Address: Assets/PREFABS/Shop/HAIRS/ObbyGame_Characters_hair_037.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4eeba90f6d3aa284585a453e6cbb09e1
+    m_Address: Assets/PREFABS/Shop/HAIRS/ObbyGame_Characters_hair_038.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 72308827e47ca87409f62f122305b18e
+    m_Address: Assets/PREFABS/Shop/HAIRS/ObbyGame_Characters_hair_032.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8329ce1cff7608247a64bd0d32ac6aa7
+    m_Address: Assets/PREFABS/Shop/HAIRS/ObbyGame_Characters_hair_054.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 882139e6d5c77074d9570c4535a4e02b
+    m_Address: Assets/PREFABS/Shop/HAIRS/ObbyGame_Characters_hair_056.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8c05b4561850c914e9ef9c88d5ef9b63
+    m_Address: Assets/PREFABS/Shop/HAIRS/ObbyGame_Characters_hair_047.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 92758b91c4496a14796cd64234157891
+    m_Address: Assets/PREFABS/Shop/HAIRS/ObbyGame_Characters_hair_050.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9ff54a729649513429a35c24015b7ff1
+    m_Address: Assets/PREFABS/Shop/HAIRS/ObbyGame_Characters_hair_053.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ae765c63ef70ad74ebef812166fb2a2a
+    m_Address: Assets/PREFABS/Shop/HAIRS/ObbyGame_Characters_hair_060.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b03ad48a6d6583646b120ed4231ddf23
+    m_Address: Assets/PREFABS/Shop/HAIRS/ObbyGame_Characters_hair_058.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b08f46d0bbb15af4fa456ca74e6929d1
+    m_Address: Assets/PREFABS/Shop/HAIRS/ObbyGame_Characters_hair_044.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b6ce3d270c4477a4798dbd590d23e7cc
+    m_Address: Assets/PREFABS/Shop/HAIRS/ObbyGame_Characters_hair_043.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b72328da23ef2884ebf3666f3806da1c
+    m_Address: Assets/PREFABS/Shop/HAIRS/ObbyGame_Characters_hair_049.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bbcfbddb26b063f45ae96179bb47b0b9
+    m_Address: Assets/PREFABS/Shop/HAIRS/ObbyGame_Characters_hair_033.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cad112c4affbc2c44b8e58bb2d424267
+    m_Address: Assets/PREFABS/Shop/HAIRS/ObbyGame_Characters_hair_052.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dc142fa4e9c33ff409f7fb879e8ebd94
+    m_Address: Assets/PREFABS/Shop/HAIRS/ObbyGame_Characters_hair_039.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e3529f62a3f024e48aab0b55bd754196
+    m_Address: Assets/PREFABS/Shop/HAIRS/ObbyGame_Characters_hair_035.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e3d60f279a2608c4b8e34b1dd309c22d
+    m_Address: Assets/PREFABS/Shop/HAIRS/ObbyGame_Characters_hair_057.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f73a94b5310cfb04c836c197b0f371c2
+    m_Address: Assets/PREFABS/Shop/HAIRS/ObbyGame_Characters_hair_045.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 1374650f54be8dc47ada689b641f26bc, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: fc065fee28d94ac4c91ff66ecbb96362, type: 2}
+    - {fileID: 11400000, guid: 729963b92b217bc4597d3486cf8b6c55, type: 2}

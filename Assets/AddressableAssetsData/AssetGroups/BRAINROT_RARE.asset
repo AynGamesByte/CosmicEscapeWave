@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: BRAINROT_RARE
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: BRAINROT_RARE
+  m_GUID: b5681478a6fa4cc4f98b077685222065
+  m_SerializeEntries:
+  - m_GUID: 239523073c805b443a659b875cc2cc1b
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/2_Rare/Gangster Footera.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 40d6a4a941375bb4fb3760c9f5bbd3d4
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/2_Rare/Ta Ta Ta Ta Sahur.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4ed7dacef09da404a8c4cc068b13f1cd
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/2_Rare/Cacto Hipopotamo.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5feeaddab47cbab45bb429db99dba6ec
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/2_Rare/Bandito Bobritto.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6d8bb19581f0d004897be9770a6e38bc
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/2_Rare/Tric-Trac-Baraboom.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ab1118021964c8c4b8a0935d4226dd6d
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/2_Rare/Boneca Ambalabu.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 1374650f54be8dc47ada689b641f26bc, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: bfffb748b5bf33c4d890e0773d86996f, type: 2}
+    - {fileID: 11400000, guid: dae3f41c47ad87142b9171dd51ea856b, type: 2}

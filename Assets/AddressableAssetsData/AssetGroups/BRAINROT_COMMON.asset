@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: BRAINROT_COMMON
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: BRAINROT_COMMON
+  m_GUID: 8f5be67b54efd0044bed64b842decb72
+  m_SerializeEntries:
+  - m_GUID: 0e517f639dfb55c4aa051cd38993f144
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/0_Common/Fluriflura.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4b07a1720e754854590327fe23c35dd3
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/0_Common/Pipi Kiwi.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8518c872720fd1f459c441f682f8090f
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/0_Common/Pipi Corni.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 93472dd09b51768428968b1624818e0e
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/0_Common/NoobiniPizzanini.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b34eaa750320c724e9115fd0cfa2cf62
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/0_Common/Raccooni Jandelini.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b3cb83ec41c5fd74788a5b90db77ad63
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/0_Common/Tim Cheese.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bbd691811207109419507ac8f7c1e9c0
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/0_Common/Talpa Di Fero.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c2e99c87377938646832f3b18e7a60f7
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/0_Common/LiriliLarila.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d3341e40164d99f409deb512aedfda60
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/0_Common/Svinina Bombardino.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 1374650f54be8dc47ada689b641f26bc, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 5fbd660e68b7d1c439b1a0873422e753, type: 2}
+    - {fileID: 11400000, guid: fd97427f8c0b4f44992883194de426f3, type: 2}

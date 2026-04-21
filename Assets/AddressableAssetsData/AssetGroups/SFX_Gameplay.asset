@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: SFX_Gameplay
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: SFX_Gameplay
+  m_GUID: 05baf9142fbb486439aef2fd0cf4b8f6
+  m_SerializeEntries:
+  - m_GUID: 31b66037a3cadfc499eaf02c84d8859e
+    m_Address: SFX/WaveDeath
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 92a58602de40aac4eac747a5d833f8d3
+    m_Address: SFX/WaveNear
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c42bc7a6317a6b44a933c3ba5595e61e
+    m_Address: SFX/MoneyCollect
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c63de71e8fbbac741ae9ea70111d25d3
+    m_Address: SFX/VipPurchase
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 198d5bf007ac9b249b51c247fe4d5b3c
+    m_Address: SFX/PetRollTick
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7e25e14d14838194c9f3d732e90f0f00
+    m_Address: SFX/PetRollWin
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2bb0d3c54f255bc4ca803b4156215da9
+    m_Address: SFX/GemsPurchase
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 1374650f54be8dc47ada689b641f26bc, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 5432c4aaca8ee6943ab0be657c3d8b8f, type: 2}
+    - {fileID: 11400000, guid: 98d5e31622ab2ae42ab910aafedce238, type: 2}

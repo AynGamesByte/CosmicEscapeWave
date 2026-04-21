@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1789530660074848a6239729a0698f4, type: 3}
+  m_Name: TrailCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::TrailCatalog
+  trails:
+  - {fileID: 11400000, guid: 13c5fc9fe5738ab4e9e229c836f47760, type: 2}
+  - {fileID: 11400000, guid: c8bda6d19f0b2244491664e20289dd73, type: 2}
+  - {fileID: 11400000, guid: a43a1579c379dab4e9565460c8c6cd8b, type: 2}
+  - {fileID: 11400000, guid: 29f6e335757e170469ff019051d9e5ca, type: 2}
+  - {fileID: 11400000, guid: c0c6694185a0fa74bb42bcc3f8dbacac, type: 2}
+  - {fileID: 11400000, guid: fa66867090aff62429f1d184671fcb7e, type: 2}
+  - {fileID: 11400000, guid: c26a007cde8ffc942a1c0654ca7143bf, type: 2}
+  - {fileID: 11400000, guid: e0c9931f64c961149a97ceabae28d4d2, type: 2}
+  - {fileID: 11400000, guid: f4e25ef924547f742a4a870c214d6e41, type: 2}
+  - {fileID: 11400000, guid: f5332ec7888e5034fb1a98d778718a7a, type: 2}
+  - {fileID: 11400000, guid: 4fa913a13f6647f4298e069cf735911d, type: 2}
+  - {fileID: 11400000, guid: ce3987df4ef4294499648f8a7db8b322, type: 2}
+  - {fileID: 11400000, guid: 5d2e5df13e9d039499ac33cd9e93f922, type: 2}

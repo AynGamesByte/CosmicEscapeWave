@@ -1,0 +1,640 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: SHOP_Materials
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: SHOP_Materials
+  m_GUID: 87ccad00bd7fde84eb0f92f79c241808
+  m_SerializeEntries:
+  - m_GUID: 009be530d8d573d4698bf727ad751bc6
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_123.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 02f29e85d6e79cb49a2d740af4b6e259
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_56.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 07a968d11e8ae024a922c28a12605271
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_60.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0a6d39e9cf80bef438e87782aa4ec4d3
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_107.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0b4ebdb6bc966c04bad98a88c7465a52
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_39.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0b647a58486142e4996c70d3a0510719
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_94.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1606d7ce1b9684b45ac93ec09b39b8e8
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_122.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 19d5ab275c18bb24d96bc9030db94bac
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_100.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1bdb5d2857981384a87cdd01154be92c
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_63.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1c8842a42bd203f48898de59c2b68850
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_9.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1dcb0393df208244bad770509eb3c00a
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_74.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1dcf4d323ea33494e9427a2d5285fbe3
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_19.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1f89de98ceff2bd40884eb7fed17a9ae
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_76.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 24baef93fb5009d4ca02182686156998
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_106.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2dabb8df9cee3414f820d120b4449c6a
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_75.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2f4223d254cf02d4c81a69baf03674cb
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_51.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 37f99b666fb03e84e8d12c65f58bec61
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_92.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 380f3680fa6f85a4ba8b323ccf2826fc
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_81.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 390a10c1d9095c94baf8101dbd4844a5
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_3.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3910329a821c40b49b270e74fa5180d9
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_105.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3a6f72740b0b0534a8956e9e5b4ed736
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_110.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3cbfe09b7b59f3e4c8459a74b0034e35
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_11.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4174beaa87e94e04da4eb0b4e4d5cacb
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_10.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4265dfe47d3e6f54eb8fef40b7757284
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_27.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4417bd5a7f2d1bd4d98ec60feaadb2e0
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_42.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 453a1604e6207854d846e925ebb3634f
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_91.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4571135e6dbfd6d449dc17a9dff6e84a
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_48.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 496453bd694d10846ba857539c4b4ce6
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_22.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4b712edaebd4f1a4ab22c72a1cad7477
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_73.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4d12dcd7b72a9f44c9f84158a777506b
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_116.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 54b79f16dba845a44ab3674288cef2fb
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_84.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 55a3ae67c2042d14a8aa06ad71ebcd8f
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_61.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 56b4324613ed1cd40941e15b26594291
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_78.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 58b41cbda8e6fc44b990bbf6b87f44da
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_41.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5dc111f329e095b4dbaf4e9cae4969ec
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_119.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5f002ee9b5c4e71449477ae3b090978f
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_40.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 668ca69103bad0e48b7650e4090eb44c
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_120.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 66e1e2b62d7c17b49b864e07fc6fa43e
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_87.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6d05f7eb4a354994c96e554ee5d594c6
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_103.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6d5e0580ccbbe584ca0bb41969df0553
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_35.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6f8242d8e733a1b45bf5359fa9207d5c
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_13.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6fe85f0402b8fc94fb6ca15cda5025ef
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_37.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7303a7f1df92aed4a960c867509d51c7
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_77.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 73ff2bd07d6fbd644826bba04baf7326
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_96.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 759a1c6a3ea978d429a824937e96e3a7
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_21.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 790b46b5e93d9d645b54a98fd0624656
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_89.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7ab7615f76593c04abd975976839a1b5
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_69.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7b79564d8f314254397a32d93b08634c
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_43.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7d6116fc224cfbd469232a9a8da42ba8
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_33.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7dfcdaed0db78ba4897865e84bae2438
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_46.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 80a1e196b38e8e84da6688994b2c577b
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_88.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 811e8c2bbbf5b8540866a72caf28c556
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_112.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 81840e37a7471b245a76fc0afec2d7ef
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_7.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 83d3c5a9ff5c25449b1c0a94414e958e
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_6.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 854dbf5cc57581e4eb387e27884a41f7
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_102.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 85a50939769aa7d4c9f3f9ed7ec3981f
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_59.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 85bbc4eb65c1baa499dc6097ca5dbed8
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_25.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 86768e0bbcbdc1f4fb1957142465fda4
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_85.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 87b25d7ca235e1946b9ae517a8ac6a09
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_99.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 886fab6b79494f24ba1f35b009253a7b
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_121.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8871422b1f99a314099e245e837a75fd
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_
+      2.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 889c2aaa404c59246b87f4fb5591dca7
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_34.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 88b88ef8b4a2a5346a942c42fd3e32c9
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_115.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 88c08cf86da00f4438d535d86efd672b
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_65.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 88f52ee339ed8e848ac29d08196f1be9
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_36.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8955629a1a8ead64daac7734c47d3256
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_55.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8b86d387311d03b498809d199d86d69e
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_95.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8cb93ee2506ed8a46a47878394dc53f6
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_109.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 90cff22ff378668498265d9b9a0f3afe
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_16.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 91939afeafb46754eac72851ca5dbc49
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_12.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 93305ba8e2f7cd14c9b7706f5f3ff26c
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_49.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9402f8a9014c79e41afc3094ed6d8f2d
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_86.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 943a6706d66633d419a7014a2607228a
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_31.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 969818501fa59a546aee8094513985e8
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_101.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9744f6e6455839c47b8bc6f6b3ce0c35
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_
+      1.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 97630a34da031c746881909a34781f52
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_98.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 99067abdac4556f4fb4847a2feafc477
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_66.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 99526236c3a89b94c9bfd61c60046441
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_93.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9a591b4365e6dfa409735786bfb1e8a0
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_64.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9a6ee1a9e506e8046887d878c6a94133
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_111.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9b724a7cc96e5524b9bab40d76efe08a
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_113.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9d6fe4df0e88268439a515911a6b2411
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_45.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9ed37a33c8f8d9f4e8417d9699349183
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_32.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: acd7f705703c6354097d98b9ce780179
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_83.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: add4fb08e3cb9154298e6559142e2cbe
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_58.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aeb57c739fe71124bbde5c3fd71e7e13
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_38.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: af29f10df6bf7df4cbe25e4b3edad2cd
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_114.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b0f48b8a4ad731448ba9963e0042f8ff
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_15.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b2a88d2db8e54084b952a3adada13cb5
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_47.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b8deeec32ef010941860b0a65492c7c1
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_44.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bc65831ade190114da2f4ffd6e71b0f5
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_68.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bc86674d3be595c4d828d803360d2bec
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_5.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bd837cbb44d48e94d95257b820394046
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_18.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c057219bf029bce4eafe37007efceb60
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_28.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c2b205b0050e165478909d0cbd43cec2
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_30.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c51acde9fda3ed644a305c34b7dc46fa
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_108.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c9c99850b489f2740aa9aff82b4d6e5a
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_29.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cd2403a92a83a254684ae290a871ae06
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_4.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d058a4da4473d89498824fc2db4f291c
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_82.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d167e84d53e24bf4aa2714c690761f63
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_80.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d2380774f6ddc9542882233828bd554d
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_70.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d37335b054933e64889b1c7018936168
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_67.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d5457baef0404be40b6246c52d9507bd
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_97.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dbc1d79b0f6ae354da08dc76795f4c4f
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_20.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dc9626f19e13e8442ab8a2eb8690bdc9
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_53.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ded41121319562d4fb554c3bdcba7c3c
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_62.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e0c086d0437d961468ac866beab8da5c
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_14.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e20e84c3a501e37458e9d7ec009d4a59
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_50.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e3bd24b7ef741b441b39ee15739a85ee
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_17.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e4a31910d1651c241901796f1c8c8f11
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_23.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e557084979cbc7443836a21b16255230
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_104.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e7b524c38a3fde84bb99475c8a29234e
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_57.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e91cae24754a7414292bf433864bdeb2
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_71.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ef9212b1a0530194ba0f254ab187ba8c
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_118.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f3625c84cf3ff014c8f7ae8ff7ed8947
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_52.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f3c36cf8930f61e478335e73f7ea3ccc
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_90.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f65094a882ece844aa79e0c1dd8b3381
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_79.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f68a4942cbb97b541afcc6dfa0f0c568
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_24.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f6924e000577c3c4aba2998cff5b08fa
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_26.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f7313bbabaa561d4aa26b3c1eec854d5
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_54.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fb25b2ea51026fd4ebe86ec8f17b696c
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_8.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: feae49a1e8117da4e8c1add1bae899ae
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_117.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fff7cb84aa4d8bd478fa59e4b7d9166f
+    m_Address: Assets/ObbyGame_Characters_MegaPack_/Material/ObbyGame_Char_MegaP_72.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 1374650f54be8dc47ada689b641f26bc, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 7393094abd1e6f445921cd63e08fb174, type: 2}
+    - {fileID: 11400000, guid: abb4aa053c72bc94eb20e78fa5e064ad, type: 2}

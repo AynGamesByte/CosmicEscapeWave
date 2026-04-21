@@ -1,0 +1,24 @@
+newmtl Mud1Mtl
+Material Color
+Ka 0.673049 0.173439 0.042987
+Kd 0.673049 0.173439 0.042987
+Ks 0.0422305 0.0108824 0.00269722 
+
+d 1
+
+Ns 0
+
+newmtl Mud13Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.0627451 0.0627451 0.0627451 
+
+d 0.4
+
+Ns 0
+
+map_Ka Mud13_diff.png
+map_Kd Mud13_diff.png
+map_d Mud13_diff.png
+

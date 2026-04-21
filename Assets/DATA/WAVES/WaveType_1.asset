@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e95e6781eb5504499c26821a0e1d81b, type: 3}
+  m_Name: WaveType_1
+  m_EditorClassIdentifier: Assembly-CSharp::WaveTypeConfig
+  prefabOverride: {fileID: 0}
+  displayName: Slow
+  labelText: Slow
+  faceSprite: {fileID: 21300000, guid: 8fdd9f15ba9be694e87c88c40c30392a, type: 3}
+  speed: 65
+  randomizeSpeed: 1
+  speedRange: {x: 61, y: 70}
+  tint: {r: 0.3066038, g: 0.7117648, b: 1, a: 1}
+  scaleMultiplier: {x: 0.5, y: 0.5, z: 1}
+  enableBob: 1
+  bobScaleYAmplitude: 0.03
+  bobFrequency: 0.8
+  weight: 0.8
+  premiumOnly: 0

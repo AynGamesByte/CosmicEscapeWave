@@ -1,0 +1,113 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: PET_PREFABS
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: PET_PREFABS
+  m_GUID: 4a3f0c35f434c2845891c625bee81955
+  m_SerializeEntries:
+  - m_GUID: 0ad73c740e5670c40bd6dde4c6ac31ef
+    m_Address: Assets/Assets/KUBIKOS - Monsters/Prefabs URP/Ghost_2.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 14d4437fd90aaaa4980556e7b1c0e5b6
+    m_Address: Assets/Assets/KUBIKOS - Monsters/Prefabs URP/Golem.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1ea1ae04f819877449abecd1cbbb6d60
+    m_Address: Assets/Assets/KUBIKOS - Monsters/Prefabs URP/Ciclop_3.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 20c1fcb3cc1e6a94c82fc8be81239318
+    m_Address: Assets/Assets/KUBIKOS - Monsters/Prefabs URP/EvilRabbit_1.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 51937049d23d8ed45b8a490aabd4e54f
+    m_Address: Assets/Assets/KUBIKOS - Monsters/Prefabs URP/Ciclop_4.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 58227782b197c7f43badfd5b99cee567
+    m_Address: Assets/Assets/KUBIKOS - Monsters/Prefabs URP/EvilRabbit_4.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 59e3dc4a085d70b40a32b964ad4be818
+    m_Address: Assets/Assets/KUBIKOS - Monsters/Prefabs URP/EvilRabbit_2.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7fd2a44f17e5fc947b6c7ad7d07ca590
+    m_Address: Assets/Assets/KUBIKOS - Monsters/Prefabs URP/EvilRabbit_3.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 905373a38e167984b8ff03a34d624c27
+    m_Address: Assets/Assets/KUBIKOS - Monsters/Prefabs URP/Bat.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 91c3268f045e19248b0222697f33d278
+    m_Address: Assets/Assets/KUBIKOS - Monsters/Prefabs URP/Skeleton_2.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9f3d771d96a2b074aa8963523fc1d61b
+    m_Address: Assets/Assets/KUBIKOS - Monsters/Prefabs URP/Zombie_1.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a03a4ca58debf004bbc71bb8179a9353
+    m_Address: Assets/Assets/KUBIKOS - Monsters/Prefabs URP/Skeleton_1.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a61f5fdbc13450749afac5da68a77caa
+    m_Address: Assets/Assets/KUBIKOS - Monsters/Prefabs URP/Ciclop_1.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b0faebba9b7ccef4e9422af59a5535b4
+    m_Address: Assets/Assets/KUBIKOS - Monsters/Prefabs URP/Zombie_2.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b3f6525188b364c4aad6810563175b16
+    m_Address: Assets/Assets/KUBIKOS - Monsters/Prefabs URP/Elemental.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dde0c61287a7ee74ab0a5b71360efa18
+    m_Address: Assets/Assets/KUBIKOS - Monsters/Prefabs URP/Ghost_1.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f37e6e02a71199c4a958a5a6f8d3ac4c
+    m_Address: Assets/Assets/KUBIKOS - Monsters/Prefabs URP/Spike.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f566695cf3d3d0648a87471d6ff8f3a2
+    m_Address: Assets/Assets/KUBIKOS - Monsters/Prefabs URP/Ciclop_2.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 1374650f54be8dc47ada689b641f26bc, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 671b9669b94201f4d821c49eaf491031, type: 2}
+    - {fileID: 11400000, guid: 8e7744e3f0736c140bbd2dfcecad014a, type: 2}

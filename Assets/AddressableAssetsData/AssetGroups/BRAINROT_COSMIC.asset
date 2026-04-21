@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: BRAINROT_COSMIC
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: BRAINROT_COSMIC
+  m_GUID: 50d47983fc7467e46be806224640be90
+  m_SerializeEntries:
+  - m_GUID: 06761179db87c7543a450bac8d54480f
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/6_Cosmic/Garama and Madundung.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1fc564145b774964b8580680d52f01b6
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/6_Cosmic/Bisonte Giuppitere.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2c2ce9043cd93bb4a811cada01e3df9a
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/6_Cosmic/Ketchuru and Musturu.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 487378740a6aa824797dd1ead11aec45
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/6_Cosmic/Spaghetti Tualetti.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 592d850e87f5c8e4695d2ace5ccf1184
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/6_Cosmic/Nuclearo Dinossauro.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 63a11793f9f600842a1419fa2b34ad72
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/6_Cosmic/La Grande Combinasion.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6437b401d5f8a254ca53976d5addfc9f
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/6_Cosmic/Esok Sekolah.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 645061738d24815458f445663e85e4bb
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/6_Cosmic/Torrtuginni Dragonfrutini.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 67453c68a57041145b402a7892197e83
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/6_Cosmic/Strawberry Elephant.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6ed06e9f0b304c849bcae43b3cb209ad
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/6_Cosmic/Dragon Cannelloni.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8e22bd11358569f4bb74f7eb4d7ad687
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/6_Cosmic/Las Tralaleritas.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b0daecd4f6999ca409ea5d0b88c04471
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/6_Cosmic/Graipuss Medussi.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c52bcf5753296bf4da63e72156cec1e0
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/6_Cosmic/job job job sahur.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d415feaa81f2db640852f56e6525df8c
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/6_Cosmic/La Vacca Saturno.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dcf58756fcb40de43980c1c5d254060a
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/6_Cosmic/Pot Hotspot.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f5a3df7035397f848ab47cd1d77b7b16
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/6_Cosmic/Chicleteira Bicicleteira.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ffaaefb04e1e53442b00ea5d6594ce36
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/6_Cosmic/Los Tralaleritos.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 1374650f54be8dc47ada689b641f26bc, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: d5c3320db0d2ff945ac6e2179eda2a34, type: 2}
+    - {fileID: 11400000, guid: 117171f137c4a9f48973bd209e1b1257, type: 2}

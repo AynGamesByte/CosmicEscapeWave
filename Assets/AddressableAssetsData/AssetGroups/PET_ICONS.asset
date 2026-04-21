@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: PET_ICONS
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: PET_ICONS
+  m_GUID: 128760fea76401644989009352742058
+  m_SerializeEntries:
+  - m_GUID: 010cb8f86179b85469f5650b6cf6d16e
+    m_Address: Assets/TEXTURES/PET_ICONS/pet11.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 044ff4f8a886be1498c67a94f209cf04
+    m_Address: Assets/TEXTURES/PET_ICONS/pet16.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 188f4119e7abfac469aa73300152833e
+    m_Address: Assets/TEXTURES/PET_ICONS/pet9.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 23e9ea30cec56c8408385d3e0e2e4286
+    m_Address: Assets/TEXTURES/PET_ICONS/pet10.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2c91a2c66acec31438c1a9bfc1352e71
+    m_Address: Assets/TEXTURES/PET_ICONS/pet13.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3994907efb750a34e8a6882c451f2370
+    m_Address: Assets/TEXTURES/PET_ICONS/pet6.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3c38eb8e2ce74c24fb289f2a87afbb95
+    m_Address: Assets/TEXTURES/PET_ICONS/pet4.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8d444fd128c9adc488600081ee746fba
+    m_Address: Assets/TEXTURES/PET_ICONS/pet8.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a94a7121b6221d54b8a0e96725c62720
+    m_Address: Assets/TEXTURES/PET_ICONS/pet14.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aa0d5f0cb02344b439bf05694ad8947d
+    m_Address: Assets/TEXTURES/PET_ICONS/pet2.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b1214f368eba3d2448337558b5eb879f
+    m_Address: Assets/TEXTURES/PET_ICONS/pet1.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d4b45c0bb1f64dd40bf128ef6b6a335e
+    m_Address: Assets/TEXTURES/PET_ICONS/pet3.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d64333388550879479cd62a70a3ee04e
+    m_Address: Assets/TEXTURES/PET_ICONS/pet15.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dcc000c3b84790f42928f918aedfcb2a
+    m_Address: Assets/TEXTURES/PET_ICONS/pet12.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f0a63a38be43c6141a40cf1d16586cdb
+    m_Address: Assets/TEXTURES/PET_ICONS/pet7.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fbceca82c757b7a40961cb4d5f07f103
+    m_Address: Assets/TEXTURES/PET_ICONS/pet5.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 1374650f54be8dc47ada689b641f26bc, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 190f5b87fe253ef409a9906d8268ce7c, type: 2}
+    - {fileID: 11400000, guid: 37cb28fd5a0a5484a957d18d3601d61d, type: 2}

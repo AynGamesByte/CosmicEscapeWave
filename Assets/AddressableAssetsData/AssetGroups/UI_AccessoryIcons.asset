@@ -1,0 +1,768 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: UI_AccessoryIcons
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: UI_AccessoryIcons
+  m_GUID: 0bbc9be7ec50dae4b9f27a7f91afacea
+  m_SerializeEntries:
+  - m_GUID: 02672ac9b62fe6648b89ae633f67667d
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAIR_ICONS/GL_ICN_ObbyGame_Characters_hair_061.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 03d2c149c414a1f418d8e2b19d0afc00
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_003.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 03d6d6694c1b0d840bbfccbeae4c85b5
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAIR_ICONS/GL_ICN_ObbyGame_Characters_hair_036.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0410bee278c9dd840a3f3bbaeda8bcb6
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set49_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0822e4880c5425a46b47b6d3e8b23860
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set35_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 08bc4eb02e7003643a4173fc3292cd99
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAT_ICONS/GL_ICN_ObbyGame_Characters_hat_023.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 093d01b5180d14d4e911be3023a076df
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set20_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0b9dee950fd52f6488d6753ea420f740
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_030.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0c18e6791f3a91e49891da2b63ea1b7c
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set17_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0c61eaf8033ae9244807eaeeddeed290
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_011.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0ecadc61832faac41832435b8562b61c
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAIR_ICONS/GL_ICN_ObbyGame_Characters_hair_044.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1000b310ce2a42a4996c84598fca735a
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAT_ICONS/GL_ICN_ObbyGame_Characters_hat_021.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 10968cc03324779408ec88e1a4b92624
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAT_ICONS/GL_ICN_ObbyGame_Characters_hat_004.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 10ca3b66ac1b8c54394b2f17a720ef7a
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAT_ICONS/GL_ICN_ObbyGame_Characters_hat_036.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 125d75ab8f9b4584dae2082d2acd95a4
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set48_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 12ca5adba4814fe478da4bac0c2a67ee
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set13_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 135f356dbaf38204c8632056d38f6bbb
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set28_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 139228903e24e1541b865d758b797df0
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set9_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 14da4bcb7ea253c47b89408d32982916
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAIR_ICONS/GL_ICN_ObbyGame_Characters_hair_053.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 16c43e33b82db4d44ad1a3a8a746a266
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAIR_ICONS/GL_ICN_ObbyGame_Characters_hair_046.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 199c977bbddf9d740897824c7dddae95
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/FACE_ICONS/face4.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1bbe217ecf1f14a448526850695c4958
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set45_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1e000c625c155954895a4bc0ce7ce980
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAT_ICONS/GL_ICN_ObbyGame_Characters_hat_025.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 22478a4ed3a920b418589e65d11eb58d
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAIR_ICONS/GL_ICN_ObbyGame_Characters_hair_043.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 227402d1dd5a6f047a07b04c003281a0
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_032.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 231d5220eac76cc4cbb2555047921080
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAT_ICONS/GL_ICN_ObbyGame_Characters_hat_046.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 23d1dee31b7eac147a77387d30a9e70f
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAT_ICONS/GL_ICN_ObbyGame_Characters_hat_016.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 27b04592be849094a9ef52628551ef67
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAT_ICONS/GL_ICN_ObbyGame_Characters_hat_011.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 29ef79e14f30bd448a56362c0f2f3cb1
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_006.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2a20f1b906277bb49be40270a5856bfb
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set32_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2b4cc5637b58d17439c8cbdaf61288c7
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAIR_ICONS/GL_ICN_ObbyGame_Characters_hair_055.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2c7ca2aac60e43144b52bdb412a8013d
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_025.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2d180a0488724064c97084bead46e7a9
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAIR_ICONS/GL_ICN_ObbyGame_Characters_hair_035.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2d71e37cffb394848b8c64ec1dc764da
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAT_ICONS/GL_ICN_ObbyGame_Characters_hat_001.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2ef91aa15fe3b5342a16d43ce4bf0559
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAT_ICONS/GL_ICN_ObbyGame_Characters_hat_024.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2f50c8de4e592f24286af6a6c1822b20
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAIR_ICONS/GL_ICN_ObbyGame_Characters_hair_031.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 31d40a4b7d453b74ea8769dfd19c1ef3
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set38_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 367d57f9592bcd449b313cfc6bb41fa0
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set33_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 37613048da9f68847a348d8aeee5e8dd
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAIR_ICONS/GL_ICN_ObbyGame_Characters_hair_034.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 379ce5b7f10ca374397266e1e61391d4
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAT_ICONS/GL_ICN_ObbyGame_Characters_hat_003.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3a024435e079f8c4791bfa80127066bf
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAT_ICONS/GL_ICN_ObbyGame_Characters_hat_007.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 429f5c159a123064a8eb1eaf577a24db
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_007.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4391943969a1cf9408f7deb1e037146d
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAT_ICONS/GL_ICN_ObbyGame_Characters_hat_040.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 44b71a50bd200c644bea967fac85b92c
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set31_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4517a9da62ca6e74085da8cb31372a12
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAIR_ICONS/GL_ICN_ObbyGame_Characters_hair_060.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4a3b15c7f9465af4e9294706a01b6c25
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set43_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4a65064e9eb51c544a3db4053ee9be42
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set8_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4d483284b8d872e4583a77d82115d9b7
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set10_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4dfdad54a6be4a648af256126b159b17
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_027.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4f4f990a741544c4daa0ea27288b7e35
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAT_ICONS/GL_ICN_ObbyGame_Characters_hat_045.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 50ee51a0d69925540b84d8b117fa4ef0
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_000.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 51d27001c59324245aeaa6d89f231841
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_036.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 52ba5bcb52030194f946df08ef3fddeb
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set25_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 54fc6c1a067b50344a558f0b5fbe7f1c
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAIR_ICONS/GL_ICN_ObbyGame_Characters_hair_042.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 57360eea76f3b9c419dc638ccd28c6fb
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_029.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 57a6a2b02bfaf544081c543ad1892118
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set16_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 57e89dc89d61cf24ea87259f9e954ecc
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAT_ICONS/GL_ICN_ObbyGame_Characters_hat_034.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 583850ed508b3e04c886bedebce79636
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set3_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 599fbca5c128c794195bec11052e8436
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAIR_ICONS/GL_ICN_ObbyGame_Characters_hair_050.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5e266990fc97a4046a9d01762dc38bac
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_014.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 69b19768ec1f55846800463344b74ecc
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAT_ICONS/GL_ICN_ObbyGame_Characters_hat_017.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6ac08e29e0c28104faf0cace32f8f609
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_031.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6bf75fb7589915a4594c63d355a18739
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set24_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6c0e89b3a005e46d6b59fcf637f5c033
+    m_Address: Assets/TEXTURES/UI/Pictoicon_Block_0.Png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 77073f18b2ccbd044b934f3ecb7e0f30
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set18_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 78b9cb204cc7c3f43b6b5121f8ec6591
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAT_ICONS/GL_ICN_ObbyGame_Characters_hat_006.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 78ba4aadccf021a468426531b949a84e
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAT_ICONS/GL_ICN_ObbyGame_Characters_hat_018.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7a24d8c1991ec9e4b97a84c6a8f0ee73
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/FACE_ICONS/face1.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7cd162a00fd8de042a3f19e94ffb44bb
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAIR_ICONS/GL_ICN_ObbyGame_Characters_hair_030.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 82f2c48bdfbe7c74589bc200a861ffb0
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_016.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 830cc3fef06e75b49826a7814c541d71
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAIR_ICONS/GL_ICN_ObbyGame_Characters_hair_047.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8352261a28eacc543a76b24ac9b5f7c8
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAT_ICONS/GL_ICN_ObbyGame_Characters_hat_012.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 84c11112135419c448260ac145563d58
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_012.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 853ba4dab4084414a92525fd5ba36180
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set29_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 87302d1e98e2c574cba07c965c390777
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAT_ICONS/GL_ICN_ObbyGame_Characters_hat_005.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 87cfcde137580fc4892a6a2f13ca37ac
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAIR_ICONS/GL_ICN_ObbyGame_Characters_hair_049.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8851f1b89066a1e4b85c2900ac2c5a7d
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_004.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 88da82555f0422b4dae1d91670c3bc0b
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set22_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 89f32affe0e616149a059c758c747e17
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set50_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8aab66d902e09ec4198b1b447b0db88a
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_033.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8bb5ebfc793d6d54d8c8b21f9886d6ad
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAIR_ICONS/GL_ICN_ObbyGame_Characters_hair_058.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8ea5d6b134506c141bf70f8f036463ce
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/FACE_ICONS/face2.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8f8a1ab43e71bc14894bd31c2c92936f
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set5_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 90364ba167825d543a1f0d3d9dcaf4a5
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAIR_ICONS/GL_ICN_ObbyGame_Characters_hair_059.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 963bdcdbf3617bb42975d45c7cdb263e
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set37_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 96e12b6b09b479946ae01d72095ddbf7
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set12_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 98e82eb9d56b7254f92fb25f42769455
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAT_ICONS/GL_ICN_ObbyGame_Characters_hat_014.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9ae29594882f90a4991782cf47a8fe28
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set40_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9dc2ee903bae6634aa4f832b4f6cebb5
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAT_ICONS/GL_ICN_ObbyGame_Characters_hat_042.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9e3e6d105dc8d5847b5b0915ba567107
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAIR_ICONS/GL_ICN_ObbyGame_Characters_hair_038.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9f1eaf1d67d099944a0f479e7b49480e
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_008.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a11cc1afe82eaa4478212041781d2d81
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set34_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a43054eec7aa11446a986331a2bc2b03
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set2_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a62a98a31874b8b43a02936729c1c226
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/FACE_ICONS/face3.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a6e9d0569d4bd634093dd6be0ce4dabc
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set42_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a84131c78cb89f8429b62f2e5e90503b
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_017.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a993b7475e4560746ac01df462fc7c61
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_041.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aad12b6813b2f2745b59a49ca7228356
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set44_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aae2a5d5f3a550d47b70c428057f70fe
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAT_ICONS/GL_ICN_ObbyGame_Characters_hat_010.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ac731d8d08aad2a49b15779f51380160
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAIR_ICONS/GL_ICN_ObbyGame_Characters_hair_033.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ad5d575c1d03dcd44a4db2c852d88b9d
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAT_ICONS/GL_ICN_ObbyGame_Characters_hat_008.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: adef602312cbd55449859b70a4b5efdd
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set21_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: af072b99ce5c69d4e96939710aa51896
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set14_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b04a6e531b4e2184d9cd4b9fbb7e2aa8
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_015.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b0b8c0f529d1c36468180f3ce0360132
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set6_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b10f96e9361df1446a2bc1623d81914b
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set19_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b1a40b78ae6a33a49927c6da7f3e2c05
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAIR_ICONS/GL_ICN_ObbyGame_Characters_hair_056.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b3ee24521c731464bab01731cbe2c9e3
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAIR_ICONS/GL_ICN_ObbyGame_Characters_hair_032.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b68bc84acf1b79e479a212af2dd901cb
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_034.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b850e8f2a257085449346a7b4f34a311
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set4_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ba4de67bc2e75014aba7550295b803b4
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_028.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bdc029738dc84a149b36c9fb175ab732
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_002.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bdecb6c5db0bcd84e928e0fc4d1f74f9
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set15_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bdf5ed9e379a4b349b3913728b3820d2
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAIR_ICONS/GL_ICN_ObbyGame_Characters_hair_037.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bee590d68043329488fe655c31e3f739
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAT_ICONS/GL_ICN_ObbyGame_Characters_hat_002.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bfb787eeac819de4890939c5f4ce1474
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAT_ICONS/GL_ICN_ObbyGame_Characters_hat_009.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c14ede089361c3d4497582e6dababb03
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_026.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c1768981ef3acf740803cc70ce5e6998
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_009.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c3580cca77cd8a04ab499c079a75f2d9
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set30_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c886c6cc9a4f91d45af0f81c1e4d6bd4
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_013.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c8be4766b6e04ce45a98f242c463174a
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAIR_ICONS/GL_ICN_ObbyGame_Characters_hair_045.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cb2bb28f9641f6e47a1ce9e6464b9218
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set39_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cbf6e07270a330949a166ee1e1565a98
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAIR_ICONS/GL_ICN_ObbyGame_Characters_hair_039.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d3fed64889b965e4487a8db2dd600b7e
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set41_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d56cab1cb21885047b010a4ad17636ef
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_018.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d678f3f2a4b4d374fa25d3dd928223da
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_001.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d72f4162c1ce6c942b306722aa9eb214
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set27_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d7aa91cfec9743a4382de5a1f3c10c20
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_005.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d7d478a74921dc140b1ebbe7c31aa05d
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set1_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d7d7a7285868e62408b0a3e55934fbe8
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set36_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: daa6d5adea866b54d8ea897395710978
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set46_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e04fa1411eeb3914ebedb140d4be7281
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set26_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e1363e7f265ec7b478940ab5a3a02809
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAIR_ICONS/GL_ICN_ObbyGame_Characters_hair_057.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e1fa40bf5404f4a49940748fb11dfb7a
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/FACE_ICONS/face5.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e30153dcfa53f354788efaf308881197
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set11_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e71f7e749c0b62144ae94a91e41474d1
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAIR_ICONS/GL_ICN_ObbyGame_Characters_hair_048.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e874b2cba3620764c87698e2e09d23dc
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAIR_ICONS/GL_ICN_ObbyGame_Characters_hair_054.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eaced7de7d5df9f42bd4763db4d01075
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_010.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ec742c13eb56bc44ba595214501291e2
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/FACE_ICONS/face6.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ed443da9a9404d146a096546160dc5fb
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAT_ICONS/GL_ICN_ObbyGame_Characters_hat_020.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f21688fed5ee5de4199c386633c938c0
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAT_ICONS/GL_ICN_ObbyGame_Characters_hat_047.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f58af31e546762d4d976a84033fb7986
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_023.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f71a8262cfa58264b8fc26a624d65e3f
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAT_ICONS/GL_ICN_ObbyGame_Characters_hat_027.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fa5270e4a016d194fb48082564daca94
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/GLASSE_ICONS/GL_ICN_ObbyGame_Characters_glasses_035.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fc1971b643f723c4c9e43416402b62a7
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAIR_ICONS/GL_ICN_ObbyGame_Characters_hair_052.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fc4d0b35db14c404a8f85a8ca41437f4
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set7_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fc552b7f3ddade64096a2a225e3d4043
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/HAT_ICONS/GL_ICN_ObbyGame_Characters_hat_041.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fda3bf44a2a99b347a1e9c87ee762978
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set23_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fe487c91b8bf6cd4bab6108e8efbc3f7
+    m_Address: Assets/TEXTURES/ACCESSORY_ICONS/OUTFITS/CHAR_ObbyGame_Characters_m_set47_.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 1374650f54be8dc47ada689b641f26bc, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: eb5f2a182d454414a873605f3913f2dc, type: 2}
+    - {fileID: 11400000, guid: e2bcf02809ea8e342bed263b4c6e74c5, type: 2}

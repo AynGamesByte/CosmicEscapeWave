@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: BRAINROT_UNCOMMON
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: BRAINROT_UNCOMMON
+  m_GUID: e000a7fd493e85e4a958b699b3abc1bb
+  m_SerializeEntries:
+  - m_GUID: 0131a751b712b9b458fa5e0abb90e7c6
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/1_Uncommon/CappuccinoAssassino.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 16dee6b6c33d4ba41b680319baea566b
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/1_Uncommon/Avocadini Antilopini.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3292b32a9d19ee8448d8d0d7ad2a44ab
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/1_Uncommon/Salamino Penguino.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3c409dee4b6820b47bbfb48574728c44
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/1_Uncommon/Avocadini Guffo.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7b06af901150be4418b2fd20d46e39f1
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/1_Uncommon/Mangolini Parrocini.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8010353e857ac5244a80ec5b6d450ed1
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/1_Uncommon/Brri Brri Bicus Dicus Bombicus.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c02e61adb87670944ab21159619746ed
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/1_Uncommon/Bambini Crostini.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c3fb3aafc835a6f47a52bbc17544726b
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/1_Uncommon/Bananita Dolphinita.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c8ab4b8507a2c1d4492d161a6c7464a5
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/1_Uncommon/Bandito Axolito.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ccd63af1e8fff6a4c99fc4579eeade10
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/1_Uncommon/Trulimero Trulicina.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ed426353e2717824ca0e37d567e4847d
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/1_Uncommon/Perochello Lemonchello.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f5d37d58be410744eac46153502bcf5e
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/1_Uncommon/Penguino Cocosino.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fff89c7fd4f021a489491b5ec89ff26d
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/1_Uncommon/Brr Brr Patapim.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 1374650f54be8dc47ada689b641f26bc, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 5f74d3922cfec764da0985aea6d6766b, type: 2}
+    - {fileID: 11400000, guid: 69c7dafa1879f1342804182cef6bcb8e, type: 2}

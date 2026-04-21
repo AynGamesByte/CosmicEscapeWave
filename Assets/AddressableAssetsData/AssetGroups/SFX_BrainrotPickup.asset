@@ -1,0 +1,458 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: SFX_BrainrotPickup
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: SFX_BrainrotPickup
+  m_GUID: 06a172ff7a5e0b44c8ca132831fa5d2e
+  m_SerializeEntries:
+  - m_GUID: 061968de64075f247954725e1ebee4f5
+    m_Address: Assets/SFX/Nuclearo_Dinossauro.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 094859a473299254fa31090e087af289
+    m_Address: Assets/SFX/Job_Job_Job_Sahur.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0cb523b545e4c5f4988bad864b2aae2d
+    m_Address: Assets/SFX/SalaminoPenguinosound.mp3.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0f571416f433ae443b2214e0574e6f8f
+    m_Address: Assets/SFX/Banananananadolphin.mp3.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 118f6c0732c8e054b9e4d4bfb2c33afb
+    m_Address: Assets/SFX/Svininabombardino.mp3.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1797a42f534ef594ab1e344e3463842c
+    m_Address: Assets/SFX/Strawberrelli_Flamingelli.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 18b7b3a328a345847baf2db15b69307d
+    m_Address: Assets/SFX/Mastodontico_Telepiedone.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1cc6be7dc354b6a4b949ea572243053a
+    m_Address: Assets/SFX/Rhino_Toasterino.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1d01b78bb698e6c4c9eb6ed1d66cee04
+    m_Address: Assets/SFX/Girafa_Celestre.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1eb3a9dd5c33dd74291a93ad4d0dce45
+    m_Address: Assets/SFX/Avocado_women3000.mp3.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1f1a17c6d0ecc754394bd75bd126cd2d
+    m_Address: Assets/SFX/Torrtuginni_Dragonfrutini.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 221c8df89ca6f294594707e6556fd8e0
+    m_Address: Assets/SFX/Piccione_Macchina.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 248925ffeb22400408478cf83e67d018
+    m_Address: Assets/SFX/Spioniro_Golubiro.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 25c4961151a55dd4cb046c74f9853d5a
+    m_Address: Assets/SFX/Brrrbrrrpataminsound.mp3.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2618de6cff32928438ac8f4c005ac78d
+    m_Address: Assets/SFX/Cocofanto_Elefanto.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 27e03b3ff4ff6884295712efe3834083
+    m_Address: Assets/SFX/Gangsterfootera.mp3.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2be3cf44ce78a1b46bb0b563fdcd70f1
+    m_Address: Assets/SFX/BrriBrriBicusDicusBombicus.mp3.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2d34cf0c2bbfe80409ef2b4afd08e743
+    m_Address: Assets/SFX/Odin_Din_Din_Dun.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 343c2e6abf1692a489de66eec3c62013
+    m_Address: Assets/SFX/Kaktycsound.mp3.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3645e6ace52c66044b9adeea4ce9bead
+    m_Address: Assets/SFX/Pipi_Potato.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 364b3a6f673ca96468202beddd52c7f9
+    m_Address: Assets/SFX/Boneacesound.mp3.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4266192ad305c0e4c9d53947a470df1d
+    m_Address: Assets/SFX/Dragon_Cannelloni.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 42f251cd692481144ad7624c77cb170d
+    m_Address: Assets/SFX/Orangutini_Ananassini.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 45ee7f4a2c7f2ac4780dc63570ed8c63
+    m_Address: Assets/SFX/RaccooniJandelinisound.mp3.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 49aff60a6999eb647b9445a816e17c59
+    m_Address: Assets/SFX/Tatatatatatatatatatsahur.mp3.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 49d71d063bf802c4ebf126d789c19455
+    m_Address: Assets/SFX/Spaghetti_Tualetti.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4f18f87bcf7546449acfb7a6da0ba000
+    m_Address: Assets/SFX/Tigroligre_Frutonni.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 52c7a613ebf67244f9300e9ca257c3f6
+    m_Address: Assets/SFX/MangolinisoundParrocini.mp3.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 57096ab36ffd95c4a8bda6bbbf2e0388
+    m_Address: Assets/SFX/La_Vacca_Saturno_Saturnita.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 58cefa78e2cf3c347bb3943f23c241f1
+    m_Address: Assets/SFX/Pipi_Kiwi_old_sound.mp3.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5d30155a19f5cb34d8b738cfea411063
+    m_Address: Assets/SFX/Pandaccini_Bananini.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 64d939688c97912409b9206098284465
+    m_Address: Assets/SFX/Matteo.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6d7c4f1221fdcd1418604cc63046797c
+    m_Address: Assets/SFX/Garama_and_Madundung.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6de1874f7ce5eae47a234fb987e26bfb
+    m_Address: Assets/SFX/Las_Tralaleritas.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6e17bc28c25f78641b1bada8829682c4
+    m_Address: Assets/SFX/Banditoracconsound.mp3.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6e78b3d7cf0a3fd46a3758df14e41a0a
+    m_Address: Assets/SFX/Lirililarila.mp3.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 714121304c108e845974983648f93d66
+    m_Address: Assets/SFX/Cacasito_Satalito.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 73a27a5aaa53039499d56c9f72e1feb6
+    m_Address: Assets/SFX/Lemonyummysound.mp3.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 75d6a5d399c5ff74b83f25b6262295e4
+    m_Address: Assets/SFX/Tralalero_Tralala.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 775c5fefcaf33084faf2807261d86cd0
+    m_Address: Assets/SFX/Ketchuru_and_Musturu.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8159a98688ce174489e10ce1e4ded08c
+    m_Address: Assets/SFX/Frigo_Camelo.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 81b9d9a5544f77b459d7fca15a39236f
+    m_Address: Assets/SFX/Trenostruzzo_Turbo_3000.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 847ee71cebd68354787a0d875ec3abea
+    m_Address: Assets/SFX/Trippi_Troppi_Troppa_Trippa.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8ec886eb8b129a54c9a2029fc02a36a0
+    m_Address: Assets/SFX/La_Grande_Combinasion.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 94eabce05594bdf47992def4fcef0675
+    m_Address: Assets/SFX/Tracoducotulu_Delapeladustuz.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 95ca8ee53aa2d8646a5191bc18781393
+    m_Address: Assets/SFX/Talpadifero.mp3.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 95e4bdea64b4f134fb53b4089610acf4
+    m_Address: Assets/SFX/Quivioli_Ameleonni.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9b642719ddacf4d41926b14d13eba86a
+    m_Address: Assets/SFX/TRICTRACBARAAAAABBOOM.mp3.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9c2de6dd1516da94d8a4f5388442c64f
+    m_Address: Assets/SFX/PC.mp3.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9e882f7e524561c4385df426242768b4
+    m_Address: Assets/SFX/Bombombini_Gusini.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9efb5baa6de30ad40acd07ebd98decda
+    m_Address: Assets/SFX/PipiCorni.mp3.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9f3d0b9abf52d1849bfc0d72b72a312a
+    m_Address: Assets/SFX/Chimpanzini_Bananini.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a6978c178c668a643894e2e3805e3b47
+    m_Address: Assets/SFX/Bulbito_Bandito_Traktorito.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a6f8565a83995174585682de489d370d
+    m_Address: Assets/SFX/Pot_Hotspot.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aabf76f0d10bbdd488aa90cbb51789ad
+    m_Address: Assets/SFX/Fluriflura.mp3.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aaebabd3d38757145a0fb15cd98b21c6
+    m_Address: Assets/SFX/Lerulerulerule.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: adb76696d9a09ec4e942d4be7a32da71
+    m_Address: Assets/SFX/Avocado_man3000.mp3.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b4569a5a4873462489c416ff333c706b
+    m_Address: Assets/SFX/Zibra_Zubra_Zibralini.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b49eda68465030b4ab463e9c35611e3c
+    m_Address: Assets/SFX/Burbaloni_Loliloli.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b4ec6e9b4b4de27409eb30defdb7bc77
+    m_Address: Assets/SFX/Los_Tralaleritos.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b87ecb42d6286fd4d800454f06fe1df5
+    m_Address: Assets/SFX/Noobini_Pizzanini_Sound.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b99204ca5f343ce498fa93b60b4f6166
+    m_Address: Assets/SFX/Chicleteira_Bicicleteira.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: baeae6c517ccd644e896202b5d847c30
+    m_Address: Assets/SFX/Te_Te_Te_Sahur.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bb2a0e77d8bde8543b519379c00ae1d0
+    m_Address: Assets/SFX/Cappucinosound.mp3.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bbf2a4053f661e84f9e47c36dceb1ae1
+    m_Address: Assets/SFX/Orcalero_Orcala.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bf8b230a54f353c48a9a0f5ac3bd5fa7
+    m_Address: Assets/SFX/Graipuss_Medussi.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c030e9ac87c59c541885b03bf3d8c270
+    m_Address: Assets/SFX/Glorbo_Fruttodrillo.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c16db7b7c4806b94581013f2c45adf61
+    m_Address: Assets/SFX/Tigrilini_Watermelini.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c276f5b5fc3b1834581063be6e5d5602
+    m_Address: Assets/SFX/Lionel_Cactuseli.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c33583edad09ba149aa53b8f1ef09a3f
+    m_Address: Assets/SFX/Esok_Sekolah.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c3b7a0bdc6859c14bbbe02563c6cb869
+    m_Address: Assets/SFX/Trulimerosound.mp3.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c48f9da8370d60f499e830c7800205ca
+    m_Address: Assets/SFX/Strawberry_Elephant.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c5087bb76854d0b4c90759ead838efe4
+    m_Address: Assets/SFX/Tartaruga_Cisterna.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c5ca0a59d0b58a8468b53b46bc9ac4d4
+    m_Address: Assets/SFX/Ballerino_Lololo.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ca85392ad889c9243af0fed4065540b7
+    m_Address: Assets/SFX/Bisonte_Giuppitere.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cafcc0002ad5e974f838f606c6a38de2
+    m_Address: Assets/SFX/Bambinisoundqwe.mp3.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d1aa101778aae2c42b02b0de8b91501b
+    m_Address: Assets/SFX/Chef_Crabracadabra.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d1c93e61a62ffdc47b0a8ead5d6eeeef
+    m_Address: Assets/SFX/Gorillo_Watermelondrillo.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d63f7abcfd1ecae468485cee12ae2998
+    m_Address: Assets/SFX/Cavallo_Virtuoso.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: df8ae9d56055a804f995de12b8d959ac
+    m_Address: Assets/SFX/Ballerina_Cappuccina.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ebfcf0f2b951cd545ba971893cfa77b8
+    m_Address: Assets/SFX/Carrotini_Brainini.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ec1891254b913cf43873dea30b31fd15
+    m_Address: Assets/SFX/Brr_es_Teh_Patipum.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ee9c2117bd72dc1498ea0cee09c39e99
+    m_Address: Assets/SFX/Blueberrinni_Octopusini.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f07cc362987d3864eb30259ae7fc7989
+    m_Address: Assets/SFX/Sigma_Boy.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f63d03c7de72b174484d83ea5717531e
+    m_Address: Assets/SFX/Pakrahmatmamat.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f9d2646b2ff8ed64f9b8b7dd310a7089
+    m_Address: Assets/SFX/Bombardiro_Crocodilo.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fc855798a21d3e343a8974db7028c0be
+    m_Address: Assets/SFX/Orcalita_Orcala.ogg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 1374650f54be8dc47ada689b641f26bc, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 76aec596c742dec4690d4ead8b79297d, type: 2}
+    - {fileID: 11400000, guid: 774688ab848ac0042b34a204be9a7c07, type: 2}

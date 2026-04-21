@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: BRAINROT_EPIC
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: BRAINROT_EPIC
+  m_GUID: 008d79307b7bdb04bbceb1bbe251bd10
+  m_SerializeEntries:
+  - m_GUID: 04b82f5facb28dd458db1491822a10d0
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/3_Epic/Zibra Zubra Zibralini.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2897fa297b77b074b9d7399526a44380
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/3_Epic/Spioniro Golubiro.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2f264bded39b1694abdf7da5efbb7518
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/3_Epic/Gorillo Watermelondrillo.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5e7f4612dc843cc42bd59708a5fecbeb
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/3_Epic/Carrotini Brainini.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 799c9bb3ccb889b4c861d279b05007e1
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/3_Epic/Rhino Toasterino.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 911e0eb336c89674d85ae305efffa2ef
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/3_Epic/Bombombini Gusini.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a26f748e31a432747b8fb3d49cfd7c18
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/3_Epic/Frigo Camelo.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a7cedba6b7acd814a81e84cfc73c7e8d
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/3_Epic/Orangutini Ananasini.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aa02324d524cfb74181fd4209449639b
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/3_Epic/Tigrilini Watermelini.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c2243c84de4b8754c9ccebf080fd279a
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/3_Epic/Bombardiro Crocodilo.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c23589a7b8099de44b0aa7794ca402b5
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/3_Epic/Te Te Te Sahur.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dc2c4824b7e0ef0409b1d8705bb25f29
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/3_Epic/Lerulerulerule.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e133b1b7719e7674c9093310ddd0cc87
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/3_Epic/Tracoducotulu Delapeladustuz.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f49a476a09f657a4ea3bc7b2ca164233
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/3_Epic/Cavallo Virtuoso.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 1374650f54be8dc47ada689b641f26bc, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: b5ff8ba0ce1b9724b81ce8c2593ffeb9, type: 2}
+    - {fileID: 11400000, guid: 74376d565ed6c0e4ca80640485fa5204, type: 2}

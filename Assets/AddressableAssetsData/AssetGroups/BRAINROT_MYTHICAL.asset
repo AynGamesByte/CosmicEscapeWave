@@ -1,0 +1,113 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: BRAINROT_MYTHICAL
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: BRAINROT_MYTHICAL
+  m_GUID: c6d2c9df2e634f54cba96d58a27c1ba5
+  m_SerializeEntries:
+  - m_GUID: 10048070a87e4414fa1178b53c8588a0
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/5_Mythical/Cacasito Satalito.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4648996ff0f2dd44f991696f853d6aa9
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/5_Mythical/Udin Din Din Dun.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4dd56147104688a42aa40f17bd1db5fd
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/5_Mythical/Trenostruzzo Turbo 3000.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4f236bae2bddb0145935ca2f3280e71f
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/5_Mythical/Tigroligre Frutonni.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 66f1d57944653fb4cb4da09d99133e10
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/5_Mythical/Brr es Teh Patipum.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6c10ee8df55c55f41ae8105124328466
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/5_Mythical/Trippi Troppi Troppa Trippa.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 72f5def17715c634ba3dec6cc441cfdc
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/5_Mythical/Giraffa Celeste.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7c81844327d62b845a405be5bf3d101a
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/5_Mythical/Ballerino Lololo.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7de6048e995721a41a25f75cb11ed430
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/5_Mythical/Matteo.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8cc9adaa2a316a6459e1f97154aebf85
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/5_Mythical/Bulbito Bandito Traktorito.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8f312395cce3582458ddbdaddd477bd8
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/5_Mythical/Orcalero Orcala.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9e45cdca5505a7d408ca257772a569b8
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/5_Mythical/Mastodontico Telepiedone.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a717b75b7676fbd4ab62dd649fcfd558
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/5_Mythical/Tartaruga Cisterna.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: af4c80c667617244aab2a590d933d6a2
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/5_Mythical/Cocofanto Elefanto.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d635132854ba11f4683d0deb6fb7a02b
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/5_Mythical/Pakrahmatmamat.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d673138e3f0f4b64ba9fa3aa54baca35
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/5_Mythical/Orcalita Orcala.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e217b493cdd099548ae17dc73e0ae0a1
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/5_Mythical/Piccione Macchina.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fe52151d48148f5419758f6b48c23a2f
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/5_Mythical/Tralalero Tralala.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 1374650f54be8dc47ada689b641f26bc, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 5a02ce9fb31d4584492a97212a9e6342, type: 2}
+    - {fileID: 11400000, guid: dba37b78640f1524d853b045d213adcb, type: 2}

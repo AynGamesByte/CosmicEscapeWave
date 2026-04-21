@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3def215488ea86743814cb7c33d15d21, type: 3}
+  m_Name: epic_2_rare_Spike
+  m_EditorClassIdentifier: Assembly-CSharp::PetDefinition
+  iconAddressKey: Assets/TEXTURES/PET_ICONS/pet12.png
+  prefabAddressKey: Assets/Assets/KUBIKOS - Monsters/Prefabs URP/Spike.prefab
+  legacyIcon: {fileID: 0}
+  legacyPrefab: {fileID: 0}
+  rarity: 2
+  bonusType: 2
+  bonusValue: 8
+  givesWaveShield: 0
+  legacyMoneyBonus: 0.65

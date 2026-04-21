@@ -1,0 +1,468 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: UI_BrainrotIcons
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: UI_BrainrotIcons
+  m_GUID: a854768c1f808b64a972de8aad59490c
+  m_SerializeEntries:
+  - m_GUID: 047aa95671c1b4844a134406a9e85e1f
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Salamino Penguino.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 056c5387544e6ba49a206f5a7d957cfb
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Tigrilini Watermelini.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 068c51b99e5576345b00a968a1b0b316
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Burbaloni Luliloli.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0a2ac36b2cf13444caec1ce0305cd31e
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Gangster Footera.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0a330dcd03d1b5f47afda778573bb737
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Cavallo Virtuoso.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0b25ae765853e864eb1297b7c2205d39
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Pipi Corni.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0bb778432f2c6584086179722b75d34f
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Raccooni Jandelini.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0df78e5496b568f4a864dd1f619eb037
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Chimpanzini Bananini.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0e4ead727413c2446bcb0a901a6c2429
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Blueberrinni Octopussini.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 14fe7edcb49d43d4d9109b9c20493ee6
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_La Grande Combinasion.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1583a245f3b66614b8daec745bb381c9
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Piccione Macchina.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 15d9cae7a6c70bb4385fe998d925e065
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Spaghetti Tualetti.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1ae694b61937fd54a822179f03621d8f
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Tim Cheese.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1bbf5db4592ad5243a1ae3cd39881c3f
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Cocofanto Elefanto.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1c09f4b731fbdf94dbd589f28c02697a
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Tralalero Tralala.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 221d587718ac10d40913d4cf1db6b8cc
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Carrotini Brainini.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 225c7e9f52eb83641ba21ca41472a3ed
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Matteo.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 350dd3079d62f044f926b7a4a7e34b35
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Pipi Kiwi.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3cd08df1811e0fd4984f52bf64bbca21
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Cacto Hipopotamo.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3de2840d2acbfe84898258a8557bdd75
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Chef Crabracadabra.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3f8574fac762873429619cf5bf817e3d
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Pipi Potato.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3fe5420ade635ba418cb33596ef86cd6
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Svinina Bombardino.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 40f41b923762eae4d8a9c139a4f2254c
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Talpa Di Fero.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4189330fbc330074cb3bbe044c50819e
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Perochello Lemonchello.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 428c26abcf6c1f342a6f659d30978419
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Pot Hotspot.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4c094bb51766c834d91e71182c107bc1
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Trippi Troppi Troppa Trippa.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4e148db7eccc3254a9592fbc33b82c79
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Cacasito Satalito.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4e62519cbf094454a995e5fb08e28ca2
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Lionel Cactuseli.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4f6ddce727de2b64bba5b89a27681869
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Brr Brr Patapim.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4ffb028bdcfe97f48bd50fb16008660e
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Spioniro Golubiro.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 51f6e6b5d88ed1047b04ccd366d784fe
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Te Te Te Sahur.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 52a26fad74085fc4a9ed97841859d315
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Bandito Axolito.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 53fa2a7d185959545be04e02ff5770ce
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Ballerino Lololo.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 55952b2ae79fe974a882c1b62c75d6a2
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Trulimero Trulicina.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5f4a12e4af0320b44838e96d4084b00d
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Tric-Trac-Baraboom.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5fa6cc9590414cd4c8d232c0f61d5e3f
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Trenostruzzo Turbo 3000.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 60c25be2c875d5b45b68f0a2b0663704
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Penguino Cocosino.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6432c7e3bae8fd5429032b7d50d9e347
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Bisonte Giuppitere.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 658b1545887ba7b419bc7038155c3f7c
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Strawberry Elephant.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6c1e914a007979c479406f5205d77525
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Gorillo Watermelondrillo.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6cd69475c03f2cf49942c965b5c951a9
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Tigroligre Frutonni.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 725222e3881bff246b9cde0878110232
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Chicleteira Bicicleteira.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7386a30c7f989944f8aad9ab3ba3b253
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Dragon Cannelloni.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7478b109ded3859428a1a2c274e2758d
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Torrtuginni Dragonfrutini.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7499909c31fc6d84d80fa3160806346d
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Glorbo Fruttodrillo.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 78c3f6dea59036244ad0019fe0f410d7
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Nuclearo Dinossauro.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 790032dea3a03454098ada96a267481a
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Orcalero Orcala.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7a7c76810ba20d74d9838cf20040f0f8
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Bulbito Bandito Traktorito.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7fb18922a27c7ec4f8ebf5048504dfd4
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Lerulerulerule.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 80f0dffa518b1e0448ba3dc084789776
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Avocadini Guffo.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 823b6ac9e152f474b8ccfa655786f132
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Bombombini Gusini.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 859b736645365b747b4c4b447d5bb546
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Orangutini Ananasini.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8647924522c024d4a907dd7d262b930b
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Giraffa Celeste.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 866e4107abf8e1442a310d4f938b14a0
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_job job job sahur.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8679b7445785c6e43b58998fc2ac0364
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Garama and Madundung.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 886861b5043adfb48a30c03240cd6050
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Brr es Teh Patipum.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8948c05f134dc8d42adb8b0633f61f80
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_NoobiniPizzanini.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 899997a282a49d242b4386016d774571
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Esok Sekolah.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 89aa61f05ee1d1e40bc1a89f6fed44e7
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_La Vacca Saturno.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 908cea8e94571184dbd6eea93341137e
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Pakrahmatmamat.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 91b13a4d4ddbdbd4fa2281bdcdd64b5a
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Bananita Dolphinita.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 931e5a37ab09e9c45adaaa09283e6860
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Quivioli Ameleonni.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9637066b054969347962f851900414a6
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Ta Ta Ta Ta Sahur.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 990811400176b924a919cadd36a0348c
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Avocadini Antilopini.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9a6a4aa002c8ee44e8a6b0418d5e837b
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Brri Brri Bicus Dicus Bombicus.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9fe718d017d4fe840aba2fc057ad05a3
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Frigo Camelo.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a0fec8e4021f1c24fac691e6c54f0400
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Bombardiro Crocodilo.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a2af579fc60b1024583f6bf9a5451879
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_LiriliLarila.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a7f9eae8431f2bb4aacfa6ccd428bba3
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Pandaccini Bananini.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aa122947da685cd458131d7e0672d350
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Tracoducotulu Delapeladustuz.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ab271d759d4df794ca4f29ce4586a31c
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Bambini Crostini.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ae32be2c0e24ed344a3c2f6f553f8169
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Boneca Ambalabu.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bc69438d30f34284d8fd1d19d80bcfba
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Los Tralaleritos.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bcea8ba99c2d4534eafae4edea8c21ee
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Strawberrelli Flamingelli.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c5447b78c9be0b344a0a521fb2b589b2
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Mangolini Parrocini.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c5a7c7c8f836677458cdf36e109ac0a0
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Ballerina Cappuccina.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c78de9365ec4c1744aa189ff5dd6dd5f
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Zibra Zubra Zibralini.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c9699a8ca61d81a43bf589987d650a1e
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Sigma Boy.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cc8dec9731bcaac438ee2271aea33e90
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Mastodontico Telepiedone.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ced6efe0685c9014b9e808748edaf522
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Rhino Toasterino.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d0bbf9f2067199149aab46e164f61d50
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Orcalita Orcala.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d67810c99b0b568468cef3a5d23dbce4
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Udin Din Din Dun.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: df670f8819db82a4d9885a210f877853
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Fluriflura.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e5c0c4be2331baa4a84e51ece852bcad
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Bandito Bobritto.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e6b4a0c49384d5c41b7959f5d802ac58
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_CappuccinoAssassino.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eab34a38c90dcd84799d55a9aa79642f
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Ketchuru and Musturu.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ebb310f9c47930343ac2c81982a86cb4
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Tartaruga Cisterna.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: edb25ba0735debf4d93a798d192a1851
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Graipuss Medussi.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f497d14dd4c07b9439ecc02a8112c005
+    m_Address: Assets/TEXTURES/BR_ICONS/BR_Las Tralaleritas.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 1374650f54be8dc47ada689b641f26bc, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 6088717efe928e84d8954934e9512e81, type: 2}
+    - {fileID: 11400000, guid: 6f171cdd83a7c594e806480d6f98ddbe, type: 2}

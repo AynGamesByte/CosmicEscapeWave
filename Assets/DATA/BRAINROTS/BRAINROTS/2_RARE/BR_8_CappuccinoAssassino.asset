@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe4696399b6ac12429dd550f29427b5c, type: 3}
+  m_Name: BR_8_CappuccinoAssassino
+  m_EditorClassIdentifier: Assembly-CSharp::BrainrotDefinition
+  id: BR_8
+  displayName: CappuccinoAssassino
+  rarity: 2
+  iconAddressKey: Assets/TEXTURES/BR_ICONS/BR_CappuccinoAssassino.png
+  baseIncomePerSec: 100
+  incomeGrowth: 1.15
+  baseUpgradeCost: 500
+  upgradeCostGrowth: 1.3
+  visualPrefabAddressKey: Assets/PREFABS/BRAINROTS_PREFAB/1_Uncommon/CappuccinoAssassino.prefab
+  pickupSfxAddressKey: SFX/Cappucinosound.mp3
+  pickupSfxVolume: 1

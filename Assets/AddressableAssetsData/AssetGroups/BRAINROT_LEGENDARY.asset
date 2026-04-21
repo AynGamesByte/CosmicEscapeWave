@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: BRAINROT_LEGENDARY
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: BRAINROT_LEGENDARY
+  m_GUID: 07856acc4e1bad247806120502a62fd0
+  m_SerializeEntries:
+  - m_GUID: 1f823f1aa11c0284781a6be892d3321b
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/4_Legendary/Blueberrinni Octopussini.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2a2aa0529a7634644950efd5598419ab
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/4_Legendary/Pandaccini Bananini.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3348c2bd567a12a4ca7b2920209f1942
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/4_Legendary/Chimpanzini Bananini.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 387ef798aa1432b43b22ff9849a7f375
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/4_Legendary/Glorbo Fruttodrillo.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3afc10b6064724541971fe5bcbb7156f
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/4_Legendary/Pipi Potato.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4474f80b81b2fa741be5e12ee7d23b91
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/4_Legendary/Strawberrelli Flamingelli.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 52b1f8918b866f94ea0f6bb0863ab6cd
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/4_Legendary/Lionel Cactuseli.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 53cd3dd1be4e886428aebbfb2dad5c85
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/4_Legendary/Sigma Boy.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8783145173e0e4c42b035da80cab6fc7
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/4_Legendary/Chef Crabracadabra.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9f10fabfc7511b54891f09463ead5b7e
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/4_Legendary/Burbaloni Luliloli.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d38fd0160ddc0e44db5fac62eee25865
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/4_Legendary/Quivioli Ameleonni.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: efc2a7a8cb8852a40ab7f807a5205ac4
+    m_Address: Assets/PREFABS/BRAINROTS_PREFAB/4_Legendary/Ballerina Cappuccina.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 1374650f54be8dc47ada689b641f26bc, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: fb75e2820f2ecfe4dab83912e93ac992, type: 2}
+    - {fileID: 11400000, guid: a4181262f570c73409f18275b2d841e4, type: 2}

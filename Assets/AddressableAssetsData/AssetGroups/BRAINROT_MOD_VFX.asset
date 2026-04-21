@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: BRAINROT_MOD_VFX
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: BRAINROT_MOD_VFX
+  m_GUID: fe77f5d41d939df48a72e67d20977670
+  m_SerializeEntries:
+  - m_GUID: 03a0ce8917004cd458ca86f0e90788ad
+    m_Address: Assets/PREFABS/VFX/Emerald.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - brainrot_mod_vfx
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2de81a9302737e443bc093ecbb3afcc1
+    m_Address: Assets/PREFABS/VFX/Gold.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - brainrot_mod_vfx
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2e584a058082f664aa6bcb40698534a0
+    m_Address: Assets/PREFABS/VFX/Diamond.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - brainrot_mod_vfx
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3801a320e9ae1bf44a14efa194c86c3f
+    m_Address: Assets/PREFABS/VFX/AmbientEffects/CFXR3 Ambient Glows.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - brainrot_mod_vfx
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7cdc17a616a056147b73f7352a113c84
+    m_Address: Assets/PREFABS/VFX/Radioactive.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - brainrot_mod_vfx
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 812a3a073213f6045b3663487ae893dc
+    m_Address: Assets/PREFABS/VFX/Admin.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - brainrot_mod_vfx
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a378d54a3a068f44ba38516a8f681eb1
+    m_Address: Assets/PREFABS/VFX/Electro.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - brainrot_mod_vfx
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: af7f4e41b45634d43bd914a5df924787
+    m_Address: Assets/PREFABS/VFX/Money.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - brainrot_mod_vfx
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ce2a5d65910668d47bd6863ff86fa3fc
+    m_Address: Assets/PREFABS/VFX/Blood.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - brainrot_mod_vfx
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f514474ff8e94554d8477de1f2f601b0
+    m_Address: Assets/PREFABS/VFX/AmbientEffects/CFXR4 Rain Falling.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - brainrot_mod_vfx
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 1374650f54be8dc47ada689b641f26bc, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 281d0503d79f2304eaed7795d280bdba, type: 2}
+    - {fileID: 11400000, guid: 8157fda412df5e4478db303e208ae9cb, type: 2}
