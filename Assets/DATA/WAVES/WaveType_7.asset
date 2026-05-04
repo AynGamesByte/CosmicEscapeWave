@@ -12,14 +12,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3e95e6781eb5504499c26821a0e1d81b, type: 3}
   m_Name: WaveType_7
   m_EditorClassIdentifier: Assembly-CSharp::WaveTypeConfig
-  prefabOverride: {fileID: 4578680019793814014, guid: 708443ef70ee57e4d9735310d33c4da6, type: 3}
+  prefabOverride: {fileID: 3266831918477424905, guid: 56b63984021fc3340ac02aee5b922163, type: 3}
   displayName: Snake
   labelText: Snake
   faceSprite: {fileID: 21300000, guid: cdcea522b9c7d9144b9abccedbd5d2c9, type: 3}
   speed: 60
   randomizeSpeed: 1
   speedRange: {x: 55, y: 80}
-  tint: {r: 0.64147156, g: 0.8509804, b: 0, a: 1}
+  tint: {r: 0.5703852, g: 0.754717, b: 0, a: 1}
+  materialColorIntensity: 5
   scaleMultiplier: {x: 0.5, y: 0.5, z: 1}
   enableBob: 1
   bobScaleYAmplitude: 0.03

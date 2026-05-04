@@ -19,7 +19,8 @@ MonoBehaviour:
   speed: 65
   randomizeSpeed: 1
   speedRange: {x: 61, y: 70}
-  tint: {r: 0.3066038, g: 0.7117648, b: 1, a: 1}
+  tint: {r: 0, g: 0.58757067, b: 1, a: 1}
+  materialColorIntensity: 5
   scaleMultiplier: {x: 0.5, y: 0.5, z: 1}
   enableBob: 1
   bobScaleYAmplitude: 0.03

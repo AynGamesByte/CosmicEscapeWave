@@ -12,14 +12,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3e95e6781eb5504499c26821a0e1d81b, type: 3}
   m_Name: WaveType_9
   m_EditorClassIdentifier: Assembly-CSharp::WaveTypeConfig
-  prefabOverride: {fileID: 4578680019793814014, guid: 5f04d4c787a6eef4aae94ae39048dba4, type: 3}
+  prefabOverride: {fileID: 6193042329257332034, guid: ddd197c62b095db428ceb1ef697f3670, type: 3}
   displayName: Stretch
   labelText: Stretch
   faceSprite: {fileID: 21300000, guid: a2786b13720a2b04083a45daf998c90e, type: 3}
   speed: 60
   randomizeSpeed: 1
   speedRange: {x: 55, y: 90}
-  tint: {r: 0.7735849, g: 0.507209, b: 0.707985, a: 1}
+  tint: {r: 0.7169812, g: 0, b: 0.5482799, a: 1}
+  materialColorIntensity: 5
   scaleMultiplier: {x: 1, y: 1, z: 1}
   enableBob: 1
   bobScaleYAmplitude: 0.03

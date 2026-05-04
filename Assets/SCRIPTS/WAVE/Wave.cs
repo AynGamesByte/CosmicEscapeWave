@@ -4,6 +4,9 @@ using UnityEngine;
 public class Wave : MonoBehaviour
 {
     private static readonly System.Collections.Generic.List<Wave> ActiveWavesInternal = new();
+    private static readonly int BaseColorId = Shader.PropertyToID("_BaseColor");
+    private static readonly int ColorId = Shader.PropertyToID("_Color");
+    private static readonly int EmissionColorId = Shader.PropertyToID("_EmissionColor");
     public static System.Collections.Generic.IReadOnlyList<Wave> ActiveWaves => ActiveWavesInternal;
 
     public struct InitData
@@ -260,10 +263,12 @@ public class Wave : MonoBehaviour
 
             renderer.GetPropertyBlock(_mpb);
 
-            if (renderer.sharedMaterial && renderer.sharedMaterial.HasProperty("_BaseColor"))
-                _mpb.SetColor("_BaseColor", color);
-            if (renderer.sharedMaterial && renderer.sharedMaterial.HasProperty("_Color"))
-                _mpb.SetColor("_Color", color);
+            if (renderer.sharedMaterial && renderer.sharedMaterial.HasProperty(BaseColorId))
+                _mpb.SetColor(BaseColorId, color);
+            if (renderer.sharedMaterial && renderer.sharedMaterial.HasProperty(ColorId))
+                _mpb.SetColor(ColorId, color);
+            if (renderer.sharedMaterial && renderer.sharedMaterial.HasProperty(EmissionColorId))
+                _mpb.SetColor(EmissionColorId, color);
 
             renderer.SetPropertyBlock(_mpb);
         }

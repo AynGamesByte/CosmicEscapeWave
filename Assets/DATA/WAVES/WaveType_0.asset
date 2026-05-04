@@ -19,8 +19,13 @@ MonoBehaviour:
   speed: 55
   randomizeSpeed: 1
   speedRange: {x: 50, y: 60}
-  tint: {r: 0, g: 0.52752686, b: 1, a: 1}
+  tint: {r: 0, g: 0.83644104, b: 1, a: 1}
+  sunCoreColor1: {r: 0, g: 0.6, b: 0.6117647, a: 0}
+  sunCoreColor2: {r: 0, g: 0.83644104, b: 1, a: 1}
+  sunCoreColor3: {r: 0, g: 0.83644104, b: 1, a: 1}
+  sunCoreColor4: {r: 0, g: 0.83644104, b: 1, a: 1}
   scaleMultiplier: {x: 0.3, y: 0.3, z: 1}
+  sunCoreColorsMigrated: 1
   enableBob: 1
   bobScaleYAmplitude: 0.03
   bobFrequency: 0.8
