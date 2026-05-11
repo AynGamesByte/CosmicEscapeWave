@@ -41,7 +41,6 @@ PlayerSettings:
     height: 1
   m_SplashScreenLogos: []
   m_VirtualRealitySplashScreen: {fileID: 0}
-  m_HolographicTrackingLossScreen: {fileID: 0}
   defaultScreenWidth: 1024
   defaultScreenHeight: 768
   defaultScreenWidthWeb: 960
@@ -114,6 +113,7 @@ PlayerSettings:
   xboxEnableGuest: 0
   xboxEnablePIXSampling: 0
   metalFramebufferOnly: 0
+  metalUseMetalDisplayLink: 0
   xboxOneResolution: 0
   xboxOneSResolution: 0
   xboxOneXResolution: 3
@@ -148,12 +148,10 @@ PlayerSettings:
   - {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   metroInputSource: 0
   wsaTransparentSwapchain: 0
-  m_HolographicPauseOnTrackingLoss: 1
   xboxOneDisableKinectGpuReservation: 1
   xboxOneEnable7thCore: 1
   vrSettings:
     enable360StereoCapture: 0
-  isWsaHolographicRemotingEnabled: 0
   enableFrameTimingStats: 0
   enableOpenGLProfilerGPURecorders: 1
   allowHDRDisplaySupport: 0
@@ -839,24 +837,24 @@ PlayerSettings:
   webWasm2023: 0
   webEnableSubmoduleStrippingCompatibility: 0
   scriptingDefineSymbols:
-    Android: DOTWEEN;PLUGIN_YG_2;TMP_YG2;RewardedAdv_yg;EnvirData_yg;Authorization_yg;Storage_yg;Leaderboards_yg;Localization_yg;StickyAdv_yg;OpenURL_yg;RedefinePlayerPrefs_yg;YandexGamesPlatform_yg;InterstitialAdv_yg;Payments_yg
-    EmbeddedLinux: DOTWEEN
-    GameCoreScarlett: DOTWEEN
-    GameCoreXboxOne: DOTWEEN
-    Kepler: DOTWEEN
-    LinuxHeadlessSimulation: DOTWEEN;PLUGIN_YG_2;TMP_YG2;RewardedAdv_yg;EnvirData_yg;Authorization_yg;Storage_yg;Leaderboards_yg;Localization_yg;StickyAdv_yg;OpenURL_yg;RedefinePlayerPrefs_yg;YandexGamesPlatform_yg;InterstitialAdv_yg;Payments_yg
-    Nintendo Switch: DOTWEEN;PLUGIN_YG_2;TMP_YG2;RewardedAdv_yg;EnvirData_yg;Authorization_yg;Storage_yg;Leaderboards_yg;Localization_yg;StickyAdv_yg;OpenURL_yg;RedefinePlayerPrefs_yg;YandexGamesPlatform_yg;InterstitialAdv_yg;Payments_yg
-    Nintendo Switch 2: DOTWEEN
-    PS4: DOTWEEN;PLUGIN_YG_2;TMP_YG2;RewardedAdv_yg;EnvirData_yg;Authorization_yg;Storage_yg;Leaderboards_yg;Localization_yg;StickyAdv_yg;OpenURL_yg;RedefinePlayerPrefs_yg;YandexGamesPlatform_yg;InterstitialAdv_yg;Payments_yg
-    PS5: DOTWEEN;PLUGIN_YG_2;TMP_YG2;RewardedAdv_yg;EnvirData_yg;Authorization_yg;Storage_yg;Leaderboards_yg;Localization_yg;StickyAdv_yg;OpenURL_yg;RedefinePlayerPrefs_yg;YandexGamesPlatform_yg;InterstitialAdv_yg;Payments_yg
-    QNX: DOTWEEN
-    Standalone: DOTWEEN;PROBUILDER_EXPERIMENTAL_FEATURES;PLUGIN_YG_2;TMP_YG2;RewardedAdv_yg;EnvirData_yg;Authorization_yg;Storage_yg;Leaderboards_yg;Localization_yg;StickyAdv_yg;OpenURL_yg;RedefinePlayerPrefs_yg;YandexGamesPlatform_yg;InterstitialAdv_yg;Payments_yg
-    VisionOS: DOTWEEN
-    WebGL: DOTWEEN;PLUGIN_YG_2;TMP_YG2;RewardedAdv_yg;EnvirData_yg;Authorization_yg;Storage_yg;Leaderboards_yg;Localization_yg;StickyAdv_yg;OpenURL_yg;RedefinePlayerPrefs_yg;YandexGamesPlatform_yg;InterstitialAdv_yg;Payments_yg;PROBUILDER_EXPERIMENTAL_FEATURES;MOREMOUNTAINS_NICEVIBRATIONS_INSTALLED
-    Windows Store Apps: DOTWEEN;PLUGIN_YG_2;TMP_YG2;RewardedAdv_yg;EnvirData_yg;Authorization_yg;Storage_yg;Leaderboards_yg;Localization_yg;StickyAdv_yg;OpenURL_yg;RedefinePlayerPrefs_yg;YandexGamesPlatform_yg;InterstitialAdv_yg;Payments_yg
-    XboxOne: DOTWEEN;PLUGIN_YG_2;TMP_YG2;RewardedAdv_yg;EnvirData_yg;Authorization_yg;Storage_yg;Leaderboards_yg;Localization_yg;StickyAdv_yg;OpenURL_yg;RedefinePlayerPrefs_yg;YandexGamesPlatform_yg;InterstitialAdv_yg;Payments_yg
-    iPhone: DOTWEEN;PLUGIN_YG_2;TMP_YG2;RewardedAdv_yg;EnvirData_yg;Authorization_yg;Storage_yg;Leaderboards_yg;Localization_yg;StickyAdv_yg;OpenURL_yg;RedefinePlayerPrefs_yg;YandexGamesPlatform_yg;InterstitialAdv_yg;Payments_yg
-    tvOS: DOTWEEN;PLUGIN_YG_2;TMP_YG2;RewardedAdv_yg;EnvirData_yg;Authorization_yg;Storage_yg;Leaderboards_yg;Localization_yg;StickyAdv_yg;OpenURL_yg;RedefinePlayerPrefs_yg;YandexGamesPlatform_yg;InterstitialAdv_yg;Payments_yg
+    Android: DOTWEEN;PLUGIN_YG_2;TMP_YG2;RewardedAdv_yg;EnvirData_yg;Authorization_yg;Storage_yg;Leaderboards_yg;Localization_yg;StickyAdv_yg;OpenURL_yg;RedefinePlayerPrefs_yg;YandexGamesPlatform_yg;InterstitialAdv_yg;Payments_yg;UNITY_POST_PROCESSING_STACK_V2;NJSON_YG2
+    EmbeddedLinux: DOTWEEN;UNITY_POST_PROCESSING_STACK_V2
+    GameCoreScarlett: DOTWEEN;UNITY_POST_PROCESSING_STACK_V2
+    GameCoreXboxOne: DOTWEEN;UNITY_POST_PROCESSING_STACK_V2
+    Kepler: DOTWEEN;UNITY_POST_PROCESSING_STACK_V2
+    LinuxHeadlessSimulation: DOTWEEN;PLUGIN_YG_2;TMP_YG2;RewardedAdv_yg;EnvirData_yg;Authorization_yg;Storage_yg;Leaderboards_yg;Localization_yg;StickyAdv_yg;OpenURL_yg;RedefinePlayerPrefs_yg;YandexGamesPlatform_yg;InterstitialAdv_yg;Payments_yg;UNITY_POST_PROCESSING_STACK_V2;NJSON_YG2
+    Nintendo Switch: DOTWEEN;PLUGIN_YG_2;TMP_YG2;RewardedAdv_yg;EnvirData_yg;Authorization_yg;Storage_yg;Leaderboards_yg;Localization_yg;StickyAdv_yg;OpenURL_yg;RedefinePlayerPrefs_yg;YandexGamesPlatform_yg;InterstitialAdv_yg;Payments_yg;UNITY_POST_PROCESSING_STACK_V2;NJSON_YG2
+    Nintendo Switch 2: DOTWEEN;UNITY_POST_PROCESSING_STACK_V2
+    PS4: DOTWEEN;PLUGIN_YG_2;TMP_YG2;RewardedAdv_yg;EnvirData_yg;Authorization_yg;Storage_yg;Leaderboards_yg;Localization_yg;StickyAdv_yg;OpenURL_yg;RedefinePlayerPrefs_yg;YandexGamesPlatform_yg;InterstitialAdv_yg;Payments_yg;UNITY_POST_PROCESSING_STACK_V2;NJSON_YG2
+    PS5: DOTWEEN;PLUGIN_YG_2;TMP_YG2;RewardedAdv_yg;EnvirData_yg;Authorization_yg;Storage_yg;Leaderboards_yg;Localization_yg;StickyAdv_yg;OpenURL_yg;RedefinePlayerPrefs_yg;YandexGamesPlatform_yg;InterstitialAdv_yg;Payments_yg;UNITY_POST_PROCESSING_STACK_V2;NJSON_YG2
+    QNX: DOTWEEN;UNITY_POST_PROCESSING_STACK_V2
+    Standalone: DOTWEEN;PROBUILDER_EXPERIMENTAL_FEATURES;PLUGIN_YG_2;TMP_YG2;RewardedAdv_yg;EnvirData_yg;Authorization_yg;Storage_yg;Leaderboards_yg;Localization_yg;StickyAdv_yg;OpenURL_yg;RedefinePlayerPrefs_yg;YandexGamesPlatform_yg;InterstitialAdv_yg;Payments_yg;UNITY_POST_PROCESSING_STACK_V2;NJSON_YG2;MOREMOUNTAINS_NICEVIBRATIONS_INSTALLED;SENTIS_ANALYTICS_ENABLED;APP_UI_EDITOR_ONLY
+    VisionOS: DOTWEEN;UNITY_POST_PROCESSING_STACK_V2
+    WebGL: DOTWEEN;PLUGIN_YG_2;TMP_YG2;RewardedAdv_yg;EnvirData_yg;Authorization_yg;Storage_yg;Leaderboards_yg;Localization_yg;StickyAdv_yg;OpenURL_yg;RedefinePlayerPrefs_yg;YandexGamesPlatform_yg;InterstitialAdv_yg;Payments_yg;PROBUILDER_EXPERIMENTAL_FEATURES;MOREMOUNTAINS_NICEVIBRATIONS_INSTALLED;UNITY_POST_PROCESSING_STACK_V2;NJSON_YG2;SENTIS_ANALYTICS_ENABLED;APP_UI_EDITOR_ONLY
+    Windows Store Apps: DOTWEEN;PLUGIN_YG_2;TMP_YG2;RewardedAdv_yg;EnvirData_yg;Authorization_yg;Storage_yg;Leaderboards_yg;Localization_yg;StickyAdv_yg;OpenURL_yg;RedefinePlayerPrefs_yg;YandexGamesPlatform_yg;InterstitialAdv_yg;Payments_yg;NJSON_YG2
+    XboxOne: DOTWEEN;PLUGIN_YG_2;TMP_YG2;RewardedAdv_yg;EnvirData_yg;Authorization_yg;Storage_yg;Leaderboards_yg;Localization_yg;StickyAdv_yg;OpenURL_yg;RedefinePlayerPrefs_yg;YandexGamesPlatform_yg;InterstitialAdv_yg;Payments_yg;UNITY_POST_PROCESSING_STACK_V2;NJSON_YG2
+    iPhone: DOTWEEN;PLUGIN_YG_2;TMP_YG2;RewardedAdv_yg;EnvirData_yg;Authorization_yg;Storage_yg;Leaderboards_yg;Localization_yg;StickyAdv_yg;OpenURL_yg;RedefinePlayerPrefs_yg;YandexGamesPlatform_yg;InterstitialAdv_yg;Payments_yg;NJSON_YG2
+    tvOS: DOTWEEN;PLUGIN_YG_2;TMP_YG2;RewardedAdv_yg;EnvirData_yg;Authorization_yg;Storage_yg;Leaderboards_yg;Localization_yg;StickyAdv_yg;OpenURL_yg;RedefinePlayerPrefs_yg;YandexGamesPlatform_yg;InterstitialAdv_yg;Payments_yg;UNITY_POST_PROCESSING_STACK_V2;NJSON_YG2
   additionalCompilerArguments: {}
   platformArchitecture: {}
   scriptingBackend:
@@ -956,6 +954,7 @@ PlayerSettings:
   captureStartupLogs: {}
   activeInputHandler: 2
   windowsGamepadBackendHint: 0
+  enableDirectStorage: 0
   cloudProjectId: c9c17a9f-a5fa-450c-a935-de04a77f5d82
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []

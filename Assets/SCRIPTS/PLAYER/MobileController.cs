@@ -19,6 +19,9 @@ public sealed class MobileController : MonoBehaviour
     [SerializeField] private float moveDeadZone = 0.05f;
     [SerializeField] private Button jumpButton;
 
+    private UIHoldButtonForwarder _jumpHoldForwarder;
+    private bool _jumpHandledOnPointerDown;
+
     private void OnEnable()
     {
         FindMissingLinks();
@@ -31,6 +34,7 @@ public sealed class MobileController : MonoBehaviour
     {
         UnbindButtons();
         SetPlayerMoveInput(Vector2.zero, false);
+        SetPlayerJumpHeld(false);
         IsMobileControlsActive = false;
 
         if (mobileRoot != null)
@@ -111,22 +115,52 @@ public sealed class MobileController : MonoBehaviour
 
         jumpButton.onClick.RemoveListener(OnJumpClicked);
         jumpButton.onClick.AddListener(OnJumpClicked);
+
+        _jumpHoldForwarder = jumpButton.GetComponent<UIHoldButtonForwarder>();
+        if (_jumpHoldForwarder == null)
+            _jumpHoldForwarder = jumpButton.gameObject.AddComponent<UIHoldButtonForwarder>();
+
+        _jumpHoldForwarder.Bind(OnJumpPointerDown, OnJumpPointerUp);
     }
 
     private void UnbindButtons()
     {
-        if (jumpButton == null)
-            return;
+        if (_jumpHoldForwarder != null)
+            _jumpHoldForwarder.Bind(null, null);
 
-        jumpButton.onClick.RemoveListener(OnJumpClicked);
+        if (jumpButton != null)
+            jumpButton.onClick.RemoveListener(OnJumpClicked);
+
+        _jumpHandledOnPointerDown = false;
     }
 
     private void OnJumpClicked()
     {
+        if (_jumpHandledOnPointerDown)
+        {
+            _jumpHandledOnPointerDown = false;
+            return;
+        }
+
         if (!IsMobileControlsActive || playerController == null || GameplayInputBlocker.IsBlocked)
             return;
 
         playerController.RequestMobileJump();
+    }
+
+    private void OnJumpPointerDown()
+    {
+        if (!IsMobileControlsActive || playerController == null || GameplayInputBlocker.IsBlocked)
+            return;
+
+        _jumpHandledOnPointerDown = true;
+        playerController.SetMobileJumpHeld(true);
+        playerController.RequestMobileJump();
+    }
+
+    private void OnJumpPointerUp()
+    {
+        SetPlayerJumpHeld(false);
     }
 
     private void SetPlayerMoveInput(Vector2 input, bool enabled)
@@ -135,6 +169,14 @@ public sealed class MobileController : MonoBehaviour
             return;
 
         playerController.SetMobileMoveInput(input, enabled);
+    }
+
+    private void SetPlayerJumpHeld(bool held)
+    {
+        if (playerController == null)
+            return;
+
+        playerController.SetMobileJumpHeld(held);
     }
 
     private static string SafeGetYandexDeviceType()

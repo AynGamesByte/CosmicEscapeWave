@@ -65,7 +65,10 @@ public class PlayerController : MonoBehaviour
 
     private Vector2 _mobileMoveInput;
     private bool _mobileJumpQueued;
+    private bool _mobileJumpHeld;
     private bool _jumpPressedThisFrame;
+    private bool _hasExternalVerticalVelocity;
+    private float _externalVerticalVelocity;
 
     private bool _wasGroundedLastFrame;
     private GravityPlatformBob _lastLandingPlatform;
@@ -77,6 +80,10 @@ public class PlayerController : MonoBehaviour
     private bool _forcedMovementActive;
 
     public bool IsForcedMovementActive => _forcedMovementActive;
+    public bool IsGrounded => _cc != null && _cc.isGrounded;
+    public bool IsJumpHeld => _mobileJumpHeld || (jump != null && jump.action != null && jump.action.IsPressed());
+    public float VerticalVelocity => _velocity.y;
+    public bool CanUseGameplayInput => _cc != null && _cc.enabled && !_forcedMovementActive && !GameplayInputBlocker.IsBlocked;
 
     public void SetMobileMoveInput(Vector2 input, bool enabled)
     {
@@ -87,6 +94,23 @@ public class PlayerController : MonoBehaviour
     public void RequestMobileJump()
     {
         _mobileJumpQueued = true;
+    }
+
+    public void SetMobileJumpHeld(bool held)
+    {
+        _mobileJumpHeld = held;
+    }
+
+    public void SetExternalVerticalVelocity(float velocity)
+    {
+        _externalVerticalVelocity = velocity;
+        _hasExternalVerticalVelocity = true;
+    }
+
+    public void ClearExternalVerticalVelocity()
+    {
+        _hasExternalVerticalVelocity = false;
+        _externalVerticalVelocity = 0f;
     }
 
     private void Awake()
@@ -152,7 +176,10 @@ public class PlayerController : MonoBehaviour
 
         HandleMove();
         HandleJump();
-        ApplyGravity();
+
+        if (!ApplyExternalVerticalVelocity())
+            ApplyGravity();
+
         UpdateExternalHorizontalVelocity();
 
         Vector3 carryDelta = GetPlatformCarryDelta();
@@ -171,7 +198,9 @@ public class PlayerController : MonoBehaviour
     {
         _jumpPressedThisFrame = false;
         _mobileJumpQueued = false;
+        _mobileJumpHeld = false;
         _moveDirection = Vector3.zero;
+        ClearExternalVerticalVelocity();
 
         _currentGroundPlatform = null;
         _platformHitThisFrame = null;
@@ -186,8 +215,10 @@ public class PlayerController : MonoBehaviour
         _forcedMovementActive = true;
         _jumpPressedThisFrame = false;
         _mobileJumpQueued = false;
+        _mobileJumpHeld = false;
         _moveDirection = Vector3.zero;
         _externalHorizontalVelocity = Vector3.zero;
+        ClearExternalVerticalVelocity();
         _velocity = Vector3.zero;
 
         _currentGroundPlatform = null;
@@ -203,8 +234,10 @@ public class PlayerController : MonoBehaviour
         _forcedMovementActive = false;
         _jumpPressedThisFrame = false;
         _mobileJumpQueued = false;
+        _mobileJumpHeld = false;
         _moveDirection = Vector3.zero;
         _externalHorizontalVelocity = Vector3.zero;
+        ClearExternalVerticalVelocity();
         _velocity = Vector3.zero;
         _lastJumpPressedTime = -999f;
     }
@@ -318,6 +351,25 @@ public class PlayerController : MonoBehaviour
             g *= fallMultiplier;
 
         _velocity.y += g * Time.deltaTime;
+    }
+
+    private bool ApplyExternalVerticalVelocity()
+    {
+        if (!_hasExternalVerticalVelocity)
+            return false;
+
+        _velocity.y = _externalVerticalVelocity;
+        _hasExternalVerticalVelocity = false;
+
+        if (_velocity.y > 0f)
+        {
+            _currentGroundPlatform = null;
+            _currentGroundPlatformUntil = 0f;
+            _landingImpactArmed = true;
+            _armedLandingPlatform = null;
+        }
+
+        return true;
     }
 
     private Vector2 ReadMoveInput()
